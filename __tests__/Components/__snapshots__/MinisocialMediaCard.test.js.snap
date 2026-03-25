@@ -1,0 +1,43 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MiniSocialMediaCard component For snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+    }
+  }
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "height": 21,
+        "marginTop": 10,
+        "width": 21,
+      }
+    }
+    testID="card-image"
+  />
+  <Text
+    style={
+      {
+        "color": "#000000",
+        "fontFamily": "montserrat",
+        "fontSize": 13,
+        "fontWeight": "700",
+        "lineHeight": 14.63,
+        "marginLeft": 3,
+        "marginTop": 13,
+      }
+    }
+  >
+    suleman
+  </Text>
+</View>
+`;

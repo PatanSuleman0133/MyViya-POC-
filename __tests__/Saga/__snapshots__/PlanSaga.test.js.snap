@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`fetchplanDataSaga should match snapshot for errors during plan data fetch 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      undefined,
+    ],
+    "context": null,
+    "fn": [MockFunction],
+  },
+  "type": "CALL",
+}
+`;
+
+exports[`fetchplanDataSaga should match snapshot for errors during plan data fetch 2`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "action": {
+      "payload": "Failed to fetch plan data",
+      "type": "FAILURE_PLAN",
+    },
+    "channel": undefined,
+  },
+  "type": "PUT",
+}
+`;
+
+exports[`planDataSaga should match snapshot for planDataSaga 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      "REQUEST_PLAN",
+      [Function],
+    ],
+    "context": null,
+    "fn": [Function],
+  },
+  "type": "FORK",
+}
+`;

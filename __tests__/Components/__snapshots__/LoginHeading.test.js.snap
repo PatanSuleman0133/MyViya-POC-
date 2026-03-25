@@ -1,0 +1,20 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LoginHeading component for snapshot 1`] = `
+<Image
+  source={
+    {
+      "testUri": "../../../src/Assets/Images/LoginFrame.png",
+    }
+  }
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "height": 58,
+      "marginTop": 35,
+      "width": 319,
+    }
+  }
+  testID="head-image"
+/>
+`;

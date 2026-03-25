@@ -1,0 +1,148 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LiveTvCard component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "backgroundColor": "#0098BA",
+      "borderRadius": 6,
+      "height": 190,
+      "opacity": 1,
+      "width": 176,
+    }
+  }
+  testID="live-tv-card"
+>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Lable.png",
+      }
+    }
+    style={
+      {
+        "height": 72.46,
+        "width": 61.5,
+      }
+    }
+    testID="image"
+  />
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Free.png",
+      }
+    }
+    style={
+      {
+        "marginTop": 6.6,
+        "position": "absolute",
+      }
+    }
+    testID="image1"
+  />
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Playbtn.png",
+      }
+    }
+    style={
+      {
+        "height": 75,
+        "marginLeft": 50,
+        "marginTop": 15,
+        "position": "absolute",
+        "transform": [
+          {
+            "scale": 1,
+          },
+        ],
+        "width": 75,
+      }
+    }
+    testID="image2"
+  />
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "height": 68,
+        "marginTop": 13,
+        "width": 115,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontFamily": "montserrat",
+          "fontSize": 24,
+          "fontWeight": "700",
+          "lineHeight": 29.26,
+          "textAlign": "center",
+        }
+      }
+    >
+      Watch Live TV
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "color": "#FFFFFF",
+        "fontFamily": "montserrat",
+        "fontSize": 12,
+        "fontWeight": "400",
+        "lineHeight": 14.63,
+        "textAlign": "center",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 14.63,
+          "textAlign": "center",
+        }
+      }
+    >
+      Local Channels + Artist Content
+    </Text>
+  </View>
+</View>
+`;

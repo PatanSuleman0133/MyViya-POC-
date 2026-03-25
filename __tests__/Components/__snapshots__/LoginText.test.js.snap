@@ -1,0 +1,120 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LoginText component for snapshot 1`] = `
+<View
+  style={
+    [
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 6,
+        "borderWidth": 1,
+        "flexDirection": "row",
+        "height": 55,
+        "marginBottom": 15,
+        "padding": 10,
+        "width": 319,
+      },
+      {
+        "borderColor": "red",
+      },
+    ]
+  }
+  testID="container"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "height": 16,
+        "marginLeft": 10,
+        "marginRight": 10,
+        "marginTop": 7,
+        "width": 16,
+      }
+    }
+    testID="image"
+  />
+  <TextInput
+    onChangeText={[MockFunction]}
+    placeholder="demo"
+    secureTextEntry={true}
+    style={
+      {
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "color": "black",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "height": 50,
+        "lineHeight": 14.63,
+      }
+    }
+    value="khan"
+  />
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "marginTop": 40,
+        "opacity": 1,
+        "position": "absolute",
+        "right": 20,
+        "transform": [
+          {
+            "translateY": -15,
+          },
+        ],
+      }
+    }
+    testID="button"
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/eye.png",
+        }
+      }
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "height": 10,
+          "width": 16,
+        }
+      }
+      testID="eye-image"
+    />
+  </View>
+</View>
+`;

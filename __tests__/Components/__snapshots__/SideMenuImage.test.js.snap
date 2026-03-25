@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SideMenuImage component for snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+      "marginLeft": 30,
+    }
+  }
+  testID="sidemenuimage"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image.png",
+      }
+    }
+    style={
+      {
+        "height": 24,
+        "width": 24,
+      }
+    }
+    testID="sidemenu-image"
+  />
+</View>
+`;

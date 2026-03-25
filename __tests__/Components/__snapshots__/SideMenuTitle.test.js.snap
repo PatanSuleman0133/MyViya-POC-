@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SideMenuTitle component for snapshot 1`] = `
+<View
+  testID="sidemenu-title"
+>
+  <Text
+    style={
+      {
+        "color": "#000000",
+        "fontFamily": "montesrrat",
+        "fontSize": 14,
+        "fontWeight": "600",
+        "lineHeight": 17,
+      }
+    }
+  >
+    demo
+  </Text>
+</View>
+`;

@@ -1,0 +1,1824 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LocalEvents screen for snap shot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFF",
+      "flex": 1,
+    }
+  }
+  testID="localevents-screen"
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 14,
+        "elevation": 5,
+        "height": 636,
+        "marginTop": 50,
+        "padding": 5,
+        "shadowColor": "black",
+        "shadowOffset": {
+          "height": 2,
+          "width": 0,
+        },
+        "shadowOpacity": 0.2,
+        "shadowRadius": 4,
+        "width": 374,
+      }
+    }
+    testID="event-bigcard"
+  >
+    <RCTScrollView
+      showsVerticalScrollIndicator={false}
+      style={
+        {
+          "alignSelf": "center",
+          "backgroundColor": "#F0F0F0",
+          "borderRadius": 10,
+          "height": 620,
+          "marginTop": 10,
+          "width": 370,
+        }
+      }
+    >
+      <View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "flexDirection": "row",
+              "height": 116,
+              "marginBottom": 4,
+              "opacity": 1,
+              "width": 371,
+            }
+          }
+          testID="event-card"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/LocalEventImage.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 4,
+                "height": 96,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 70,
+              }
+            }
+            testID="images"
+          />
+          <View
+            style={
+              {
+                "height": 94,
+                "marginLeft": 15,
+                "marginTop": 9,
+                "width": 253,
+              }
+            }
+          >
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontFamily": "montserrat",
+                  "fontSize": 14,
+                  "fontWeight": "700",
+                  "lineHeight": 21,
+                  "textAlign": "left",
+                }
+              }
+            >
+              Music Fest 2024
+            </Text>
+            <View
+              style={
+                {
+                  "height": 44,
+                  "width": 246,
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Calender.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  2024-12-31
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "flexDirection": "row",
+                    "height": 20,
+                    "marginTop": 5,
+                    "width": 246,
+                  }
+                }
+              >
+                <Image
+                  source={
+                    {
+                      "testUri": "../../../src/Assets/Images/Location.png",
+                    }
+                  }
+                  style={
+                    {
+                      "backgroundColor": "#FFFFFF",
+                      "height": 16,
+                      "marginTop": 2,
+                      "width": 16,
+                    }
+                  }
+                  testID="image"
+                />
+                <Text
+                  style={
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 20,
+                      "marginBottom": 3,
+                      "marginLeft": 5,
+                    }
+                  }
+                >
+                  Event Center, Downtown
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+    </RCTScrollView>
+  </View>
+</View>
+`;

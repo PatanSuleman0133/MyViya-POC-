@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`fetchMyAccountDataSaga should match snapshot for errors during my account data fetch 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      undefined,
+    ],
+    "context": null,
+    "fn": [MockFunction],
+  },
+  "type": "CALL",
+}
+`;
+
+exports[`fetchMyAccountDataSaga should match snapshot for errors during my account data fetch 2`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "action": {
+      "payload": "Failed to fetch my account data",
+      "type": "FAILURE_MYACCOUNT",
+    },
+    "channel": undefined,
+  },
+  "type": "PUT",
+}
+`;
+
+exports[`myAccountDataSaga should match snapshot for myAccountDataSaga 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      "REQUEST_MYACCOUNT",
+      [Function],
+    ],
+    "context": null,
+    "fn": [Function],
+  },
+  "type": "FORK",
+}
+`;

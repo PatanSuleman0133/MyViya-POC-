@@ -1,0 +1,2067 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LocalArtist screen for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="local-artist"
+>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "height": 616,
+        "marginTop": 30,
+        "width": 366,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "borderColor": "#005EAD",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "flexDirection": "row",
+          "height": 40,
+          "width": 366,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/SearchIcon.png",
+          }
+        }
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "height": 20,
+            "marginLeft": 10,
+            "marginTop": 8,
+            "width": 20,
+          }
+        }
+        testID="image"
+      />
+      <TextInput
+        onChangeText={[Function]}
+        placeholder="Search by name"
+        style={
+          {
+            "color": "#BDBDBD",
+            "fontFamily": "monserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "lineHeight": 19.2,
+            "marginLeft": 10,
+          }
+        }
+        value=""
+      />
+    </View>
+    <RCTScrollView
+      showsVerticalScrollIndicator={false}
+      style={
+        {
+          "alignSelf": "center",
+          "height": 552,
+          "marginTop": 24,
+          "width": 364,
+        }
+      }
+    >
+      <View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={true}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/Actor1.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              DJ Avalanche
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/Actor2.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Stepaine Chalana..
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/Actor3.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Chef Julius Jackson
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "height": 111,
+              "width": 364,
+            }
+          }
+          testID="actor-card-container"
+        >
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+          <View
+            accessibilityState={
+              {
+                "busy": undefined,
+                "checked": undefined,
+                "disabled": undefined,
+                "expanded": undefined,
+                "selected": undefined,
+              }
+            }
+            accessibilityValue={
+              {
+                "max": undefined,
+                "min": undefined,
+                "now": undefined,
+                "text": undefined,
+              }
+            }
+            accessible={true}
+            collapsable={false}
+            focusable={false}
+            onClick={[Function]}
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
+            onResponderTerminationRequest={[Function]}
+            onStartShouldSetResponder={[Function]}
+            style={
+              {
+                "height": 111,
+                "opacity": 1,
+                "width": 88,
+              }
+            }
+            testID="actor-card"
+          >
+            <Image
+              source={
+                {
+                  "testUri": "../../../src/Assets/Images/DefaultActor.png",
+                }
+              }
+              style={
+                {
+                  "alignSelf": "center",
+                  "backgroundColor": "#FFFFFF",
+                  "height": 70,
+                  "width": 70,
+                }
+              }
+              testID="actor-image"
+            />
+            <Text
+              style={
+                {
+                  "color": "#000000",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "marginTop": 5,
+                  "textAlign": "center",
+                }
+              }
+            >
+              Artist 1
+               
+            </Text>
+          </View>
+        </View>
+      </View>
+    </RCTScrollView>
+  </View>
+</View>
+`;

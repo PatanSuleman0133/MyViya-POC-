@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`dataReducer should match the snapshot for FETCH_PAYMENTDATA_SUCCESS 1`] = `
+{
+  "error": null,
+  "loading": false,
+  "paymentdata": [
+    {
+      "name": "Account 1",
+    },
+    {
+      "name": "Account 2",
+    },
+  ],
+}
+`;

@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`dataReducer should match the snapshot for FETCH_DATA_SUCCESS 1`] = `
+{
+  "artistdata": [
+    {
+      "name": "Artist 1",
+    },
+    {
+      "name": "Artist 2",
+    },
+  ],
+  "error": null,
+  "loading": false,
+}
+`;

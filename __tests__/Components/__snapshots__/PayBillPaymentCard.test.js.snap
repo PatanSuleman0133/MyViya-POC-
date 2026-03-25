@@ -1,0 +1,110 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PayBillPaymentCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignSelf": "center",
+      "backgroundColor": "#FFFFFF",
+      "borderColor": "#AFC0D2",
+      "borderRadius": 6,
+      "borderWidth": 1,
+      "flexDirection": "row",
+      "height": 59,
+      "marginTop": 15,
+      "width": 344,
+    }
+  }
+  testID="paybill-paymentcard"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "center",
+        "height": 26,
+        "marginLeft": 15,
+        "width": 36,
+      }
+    }
+    testID="paybill-image"
+  />
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#4E4540",
+        "fontFamily": "mmontserrat",
+        "fontSize": 12,
+        "lineHeight": 17,
+        "marginLeft": 15,
+      }
+    }
+  >
+    demo
+  </Text>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "borderRadius": 50,
+        "borderWidth": 1,
+        "height": 16,
+        "justifyContent": "center",
+        "marginLeft": 135,
+        "opacity": 1,
+        "width": 16,
+      }
+    }
+    testID="paybill-button"
+  >
+    <View
+      style={
+        [
+          {
+            "borderRadius": 50,
+            "height": 11,
+            "width": 11,
+          },
+          {
+            "backgroundColor": "#eee",
+          },
+        ]
+      }
+      testID="dot"
+    />
+  </View>
+</View>
+`;

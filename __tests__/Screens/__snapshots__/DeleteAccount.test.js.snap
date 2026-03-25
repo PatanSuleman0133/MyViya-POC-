@@ -1,0 +1,183 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`DeleteAccount screen for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#ffffff",
+      "flex": 1,
+    }
+  }
+  testID="delete-account"
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 14,
+        "elevation": 10,
+        "height": 600,
+        "marginTop": 30,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 370,
+      }
+    }
+    testID="delete-screen-card"
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/DeleteScreen.png",
+        }
+      }
+      style={
+        {
+          "alignSelf": "center",
+          "height": 280,
+          "width": 200,
+        }
+      }
+      testID="image"
+    />
+    <View
+      style={
+        {
+          "alignSelf": "center",
+          "height": 200,
+          "width": 330,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#000000",
+            "fontFamily": "montserrat",
+            "fontSize": 17,
+            "fontWeight": "700",
+            "lineHeight": 18,
+            "marginBottom": 15,
+          }
+        }
+      >
+        We're sorry to hear that you want to delete your account
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 15,
+          }
+        }
+      >
+        Are you sure you want to proceed with deleting your MyViya account?
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 15,
+          }
+        }
+      >
+        Please note that onces deleted,your account can't be restored
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#000000",
+            "fontFamily": "montserrat",
+            "fontSize": 17,
+            "fontWeight": "700",
+            "lineHeight": 18,
+            "marginBottom": 15,
+          }
+        }
+      >
+        If you wish to use our service again,you will need to create a new account.
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "marginTop": 25,
+        }
+      }
+    >
+      <View
+        testID="register-button"
+      >
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "alignItems": "center",
+              "backgroundColor": "#F36F31",
+              "borderRadius": 6,
+              "height": 50,
+              "justifyContent": "center",
+              "marginBottom": 30,
+              "opacity": 1,
+              "width": 365,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#FFFFFF",
+                "fontSize": 16,
+                "fontWeight": "bold",
+              }
+            }
+          >
+            Delete
+          </Text>
+        </View>
+      </View>
+    </View>
+  </View>
+</View>
+`;

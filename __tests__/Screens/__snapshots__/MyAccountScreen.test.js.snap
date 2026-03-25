@@ -1,0 +1,521 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyAccountScreen screen for snap shot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="myaccount-screen"
+>
+  <View
+    style={
+      {
+        "padding": 10,
+      }
+    }
+    testID="logged-card"
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "lineHeight": 17,
+          "marginLeft": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      Logged in as
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+          "marginLeft": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      Customer number:
+      123
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 83,
+        "justifyContent": "space-between",
+        "marginTop": 15,
+        "width": 374,
+      }
+    }
+    testID="myaccountscreen-drop"
+  >
+    <Text
+      style={
+        {
+          "color": "#0098BA",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Switch your account statement
+    </Text>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "borderColor": "#005EAD",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "flexDirection": "row",
+          "height": 50,
+          "justifyContent": "space-between",
+          "opacity": 1,
+          "paddingHorizontal": 10,
+          "width": 374,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+          }
+        }
+      >
+        number
+      </Text>
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Triangle.png",
+          }
+        }
+        style={
+          {
+            "height": 10,
+            "width": 16,
+          }
+        }
+        testID="myaccountscreen-logo"
+      />
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "flexDirection": "row",
+        "height": 30,
+        "justifyContent": "space-between",
+        "marginTop": 30,
+        "width": 374,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Accounts on selected statement
+    </Text>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "color": "#7F7770",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            },
+            {
+              "color": "#F36F21",
+              "lineHeight": 17.7,
+              "marginRight": 10,
+            },
+          ]
+        }
+      >
+        VIEW
+      </Text>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 318,
+        "marginTop": 15,
+        "width": 382,
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "backgroundColor": "#F4F4F4",
+          "borderRadius": 6,
+          "flexDirection": "row",
+          "height": 90,
+          "marginBottom": 15,
+          "opacity": 1,
+          "width": 382,
+        }
+      }
+      testID="myaccount-screencard"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/GMSWireless.png",
+          }
+        }
+        style={
+          {
+            "alignSelf": "center",
+            "height": 32,
+            "marginLeft": 20,
+            "width": 32,
+          }
+        }
+        testID="myaccountscreencard-image"
+      />
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "marginLeft": 20,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "700",
+              "lineHeight": 19.5,
+            }
+          }
+        >
+          type1
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#7F7770",
+              "fontFamily": "monserrat",
+              "fontSize": 12,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          number
+        </Text>
+      </View>
+    </View>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "backgroundColor": "#F4F4F4",
+          "borderRadius": 6,
+          "flexDirection": "row",
+          "height": 90,
+          "marginBottom": 15,
+          "opacity": 1,
+          "width": 382,
+        }
+      }
+      testID="myaccount-screencard"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/CableTV.png",
+          }
+        }
+        style={
+          {
+            "alignSelf": "center",
+            "height": 32,
+            "marginLeft": 20,
+            "width": 32,
+          }
+        }
+        testID="myaccountscreencard-image"
+      />
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "marginLeft": 20,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "700",
+              "lineHeight": 19.5,
+            }
+          }
+        />
+        <Text
+          style={
+            {
+              "color": "#7F7770",
+              "fontFamily": "monserrat",
+              "fontSize": 12,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          number
+        </Text>
+      </View>
+    </View>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "backgroundColor": "#F4F4F4",
+          "borderRadius": 6,
+          "flexDirection": "row",
+          "height": 90,
+          "marginBottom": 15,
+          "opacity": 1,
+          "width": 382,
+        }
+      }
+      testID="myaccount-screencard"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Wifi.png",
+          }
+        }
+        style={
+          {
+            "alignSelf": "center",
+            "height": 32,
+            "marginLeft": 20,
+            "width": 32,
+          }
+        }
+        testID="myaccountscreencard-image"
+      />
+      <View
+        style={
+          {
+            "alignSelf": "center",
+            "marginLeft": 20,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "700",
+              "lineHeight": 19.5,
+            }
+          }
+        >
+          type3
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#7F7770",
+              "fontFamily": "monserrat",
+              "fontSize": 12,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          number
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

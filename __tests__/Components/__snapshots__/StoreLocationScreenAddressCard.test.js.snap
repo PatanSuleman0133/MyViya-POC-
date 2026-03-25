@@ -1,0 +1,335 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StoreLocationScreenAddressCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 14,
+      "elevation": 10,
+      "height": 203,
+      "position": "absolute",
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "height": 0,
+        "width": 0,
+      },
+      "shadowOpacity": 0.25,
+      "shadowRadius": 10,
+      "top": "60%",
+      "width": 374,
+    }
+  }
+  testID="store-location-search-card"
+>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "alignSelf": "flex-end",
+        "marginRight": 8,
+        "marginTop": 8,
+        "opacity": 1,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/Close.png",
+        }
+      }
+      testID="addresscard-image"
+    />
+  </View>
+  <View
+    style={
+      {
+        "marginLeft": 20,
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 60,
+          "opacity": 1,
+          "width": 330,
+        }
+      }
+      testID="storelocation-minicard"
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "height": 60,
+            "justifyContent": "center",
+            "width": 48,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Store.png",
+            }
+          }
+        />
+      </View>
+      <View
+        style={
+          {
+            "height": 57,
+            "justifyContent": "center",
+            "marginLeft": 17,
+            "width": 262,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#000000",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "lineHeight": 19.5,
+              "marginBottom": 3,
+            }
+          }
+        >
+          ST. CROIX
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "lineHeight": 19.5,
+                "marginBottom": 3,
+              },
+              {
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17.07,
+              },
+            ]
+          }
+        >
+          Telecommunications service provider
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "height": 13,
+              "justifyContent": "space-between",
+              "width": 108,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          />
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          />
+        </View>
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "marginLeft": 20,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#949494",
+          "fontSize": 12,
+          "fontWeight": "325",
+          "lineHeight": 14.4,
+        }
+      }
+    >
+      Address
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontSize": 14,
+          "fontWeight": "325",
+          "lineHeight": 16.8,
+        }
+      }
+    >
+      Tutu Park, 4611 Tutu Park #200
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "marginTop": 10,
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "backgroundColor": "#F36F21",
+          "borderRadius": 6,
+          "height": 50,
+          "justifyContent": "center",
+          "opacity": 1,
+          "width": 341,
+        }
+      }
+      testID="storelocation-button"
+    >
+      <Text
+        style={
+          [
+            {
+              "color": "#FFFFFF",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "300",
+              "lineHeight": 14.63,
+            },
+            {
+              "fontSize": 16,
+              "fontWeight": "600",
+              "lineHeight": 19.5,
+            },
+          ]
+        }
+      >
+        Navigate me
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#FFFFFF",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "300",
+            "lineHeight": 14.63,
+          }
+        }
+      >
+        (2min walk)
+      </Text>
+    </View>
+  </View>
+</View>
+`;

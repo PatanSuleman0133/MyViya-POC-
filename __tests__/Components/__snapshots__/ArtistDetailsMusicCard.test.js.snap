@@ -1,0 +1,84 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArtistDetailsMusicCard component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "flexDirection": "row",
+      "height": 70,
+      "marginBottom": 10,
+      "opacity": 1,
+      "width": 375,
+    }
+  }
+  testID="button"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/artist.png",
+      }
+    }
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "height": 66,
+        "marginRight": 5,
+        "width": 66,
+      }
+    }
+    testID="image"
+  />
+  <View
+    style={
+      {
+        "height": 50,
+        "marginTop": 10,
+        "width": 306,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 16,
+          "fontWeight": "700",
+          "lineHeight": 19.5,
+        }
+      }
+    >
+      suleman
+       
+    </Text>
+  </View>
+</View>
+`;

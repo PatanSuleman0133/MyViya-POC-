@@ -1,0 +1,245 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ChangeEmailScreenSelectCard component for snapshot 1`] = `
+<View
+  testID="change-selector"
+>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 83,
+        "justifyContent": "space-between",
+        "marginTop": 15,
+        "width": 374,
+      }
+    }
+    testID="paymentscreen-testcard"
+  >
+    <Text
+      style={
+        {
+          "color": "#0098BA",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Select email you wish to change
+    </Text>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderColor": "#0098BA",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "flexDirection": "row",
+          "height": 50,
+          "justifyContent": "space-between",
+          "padding": 13,
+          "width": 374,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+          }
+        }
+      >
+        Select
+      </Text>
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 1,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "uri": "https://example.com/reel-image.png",
+            }
+          }
+          style={
+            {
+              "height": 10,
+              "width": 16,
+            }
+          }
+          testID="paymentscreentextcard-image"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "flex-start",
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 14,
+        "elevation": 10,
+        "height": 103,
+        "justifyContent": "center",
+        "padding": 15,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 374,
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 6,
+          }
+        }
+      >
+        Primary email ID
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "borderColor": "#F4F4F4",
+          "borderWidth": 1,
+          "height": 1,
+          "marginBottom": 5,
+          "marginTop": 6,
+          "width": 334,
+        }
+      }
+    />
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 6,
+          }
+        }
+      >
+        Secondary email ID
+      </Text>
+    </View>
+  </View>
+</View>
+`;

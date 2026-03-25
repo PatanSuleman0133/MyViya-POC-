@@ -1,0 +1,90 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LocalContentCard component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "backgroundColor": "red",
+      "borderRadius": 8,
+      "height": 214,
+      "opacity": 1,
+      "width": 160,
+    }
+  }
+  testID="button"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "height": 154,
+        "width": 160,
+      }
+    }
+    testID="image"
+  />
+  <View>
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontFamily": "montserrat",
+          "fontSize": 16,
+          "fontWeight": "700",
+          "lineHeight": 19.5,
+          "marginTop": 5,
+          "textAlign": "center",
+        }
+      }
+    >
+      main
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 14.63,
+          "marginTop": 5,
+          "textAlign": "center",
+        }
+      }
+    >
+      demo
+    </Text>
+  </View>
+</View>
+`;

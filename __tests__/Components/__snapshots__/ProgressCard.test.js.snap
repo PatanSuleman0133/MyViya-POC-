@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ProgressCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "height": 370,
+      "padding": 10,
+      "width": 370,
+    }
+  }
+  testID="progress-card"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image.png",
+      }
+    }
+    testID="progresscard-image"
+  />
+  <Text
+    style={
+      {
+        "color": "#979797",
+        "fontSize": 21,
+        "fontWeight": "700",
+        "lineHeight": 21,
+        "marginTop": 30,
+      }
+    }
+  >
+    demo
+  </Text>
+</View>
+`;

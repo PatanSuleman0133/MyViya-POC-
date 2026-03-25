@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TabBarIcon component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "justifyContent": "center",
+    }
+  }
+  testID="tabbar-icon"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "height": 24,
+        "width": 24,
+      }
+    }
+    testID="tabbar-iconimage"
+  />
+</View>
+`;

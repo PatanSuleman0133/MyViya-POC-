@@ -1,0 +1,45 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PayBillScreenPartPay component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignSelf": "center",
+      "flexDirection": "row",
+      "height": 25,
+      "justifyContent": "space-between",
+      "marginTop": 15,
+      "width": 374,
+    }
+  }
+  testID="paybillscreen-partpay"
+>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#4E4540",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+      }
+    }
+  >
+    PAY(Partpayment)
+  </Text>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#000000",
+        "fontFamily": "monserrat",
+        "fontSize": 21,
+        "fontWeight": "700",
+      }
+    }
+  >
+    23
+  </Text>
+</View>
+`;

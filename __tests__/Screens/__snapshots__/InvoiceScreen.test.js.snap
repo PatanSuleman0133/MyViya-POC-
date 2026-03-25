@@ -1,0 +1,674 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InvoiceScreen for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+      "justifyContent": "center",
+    }
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 6,
+        "elevation": 10,
+        "height": 542,
+        "padding": 5,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 370,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderBottomWidth": 2,
+          "borderColor": "#F4F4F4",
+          "flexDirection": "row",
+          "height": 70,
+          "justifyContent": "space-between",
+          "width": 340,
+        }
+      }
+    >
+      <View>
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Invoice
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#0098BA",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+              },
+              {
+                "color": "#7F7770",
+                "fontSize": 12,
+                "fontWeight": "400",
+              },
+            ]
+          }
+        >
+          ORIGINAL
+        </Text>
+      </View>
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/InvoiceLogo.png",
+          }
+        }
+        style={
+          {
+            "alignSelf": "center",
+            "height": 23.61,
+            "width": 51,
+          }
+        }
+        testID="card-image"
+      />
+    </View>
+    <View
+      style={
+        {
+          "borderBottomWidth": 2,
+          "borderColor": "#F4F4F4",
+          "height": 125,
+          "marginTop": 10,
+          "width": 340,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "marginBottom": 5,
+            "marginTop": 5,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Invoice Number:
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          123456
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "marginBottom": 5,
+            "marginTop": 5,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Invoice Date:
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          2023-12-25
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "marginBottom": 5,
+            "marginTop": 5,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Due Date:
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          2024-01-01
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "marginBottom": 5,
+            "marginTop": 5,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Total amount paid:
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          $999.99
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "borderBottomWidth": 2,
+          "borderColor": "#F4F4F4",
+          "height": 65,
+          "marginTop": 10,
+          "width": 340,
+        }
+      }
+      testID="mini-card"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "marginBottom": 10,
+            "width": 340,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Account Type
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          Savings
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "marginBottom": 10,
+            "width": 340,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Amount Paid
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          $300.00
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "borderBottomWidth": 2,
+          "borderColor": "#F4F4F4",
+          "height": 65,
+          "marginTop": 10,
+          "width": 340,
+        }
+      }
+      testID="mini-card"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "marginBottom": 10,
+            "width": 340,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Account Type
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          Current
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "marginBottom": 10,
+            "width": 340,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Amount Paid
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          $400.00
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "borderBottomWidth": 2,
+          "borderColor": "#F4F4F4",
+          "height": 65,
+          "marginTop": 10,
+          "width": 340,
+        }
+      }
+      testID="mini-card"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "marginBottom": 10,
+            "width": 340,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Account Type
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          Credit
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "marginBottom": 10,
+            "width": 340,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Amount Paid
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              },
+              {
+                "fontWeight": "700",
+              },
+            ]
+          }
+        >
+          $299.99
+        </Text>
+      </View>
+    </View>
+    <Text
+      style={
+        [
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginTop": 10,
+          },
+          {
+            "marginRight": 22,
+          },
+        ]
+      }
+    >
+      The invoice amount has been paid by Credit card/Visa
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginTop": 10,
+          },
+          {
+            "textAlign": "left",
+          },
+        ]
+      }
+    >
+      Registered Address: 79 Brickdam Stabroek, Georgetown, Guyana
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "marginTop": 15,
+      }
+    }
+  >
+    <View
+      testID="register-button"
+    >
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 30,
+            "opacity": 1,
+            "width": 365,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          Download Invoice
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

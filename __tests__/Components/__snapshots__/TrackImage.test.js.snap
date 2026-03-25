@@ -1,0 +1,21 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TrackImage component for snapshot 1`] = `
+<Image
+  source={
+    {
+      "uri": "https://example.com/image1.png",
+    }
+  }
+  style={
+    {
+      "height": 70,
+      "marginBottom": 10,
+      "resizeMode": "contain",
+      "top": 4,
+      "width": 374,
+    }
+  }
+  testID="track-image"
+/>
+`;

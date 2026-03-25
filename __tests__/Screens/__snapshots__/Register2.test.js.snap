@@ -1,0 +1,427 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Register2 component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Track2.png",
+      }
+    }
+    style={
+      {
+        "height": 70,
+        "marginBottom": 10,
+        "resizeMode": "contain",
+        "top": 4,
+        "width": 374,
+      }
+    }
+    testID="track-image"
+  />
+  <View>
+    <View
+      testID="register-text"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "flex-start",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "Montserrat",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginBottom": 15,
+            }
+          }
+        >
+          User ID
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 6,
+              "borderWidth": 1,
+              "height": 50,
+              "marginBottom": 15,
+              "padding": 5,
+              "width": 365,
+            },
+            {
+              "borderColor": "#0098BA",
+            },
+          ]
+        }
+        testID="registertext-card"
+      >
+        <TextInput
+          editable={false}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "height": 40,
+              "lineHeight": 17,
+            }
+          }
+          value="TestUser"
+        />
+      </View>
+    </View>
+    <View
+      testID="register-text"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "flex-start",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "Montserrat",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginBottom": 15,
+            }
+          }
+        >
+          New password
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 6,
+              "borderWidth": 1,
+              "height": 50,
+              "marginBottom": 15,
+              "padding": 5,
+              "width": 365,
+            },
+            {
+              "borderColor": "#0098BA",
+            },
+          ]
+        }
+        testID="registertext-card"
+      >
+        <TextInput
+          onChangeText={[Function]}
+          secureTextEntry={true}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "height": 40,
+              "lineHeight": 17,
+            }
+          }
+          value=""
+        />
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "position": "absolute",
+              "right": 20,
+              "top": "100%",
+              "transform": [
+                {
+                  "translateY": -15,
+                },
+              ],
+            }
+          }
+          testID="registertest-button"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/eye.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "height": 10,
+                "width": 16,
+              }
+            }
+            testID="register-eye"
+          />
+        </View>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "flexDirection": "row",
+          "marginBottom": 20,
+          "width": "110%",
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#2D2D2D",
+            "fontSize": 10,
+            "fontWeight": "400",
+            "lineHeight": 17,
+          }
+        }
+      >
+        Password must contain at least 8 characters, 1 numeric and 1 uppercase 
+      </Text>
+    </View>
+    <View
+      testID="register-text"
+    >
+      <View
+        style={
+          {
+            "flexDirection": "row",
+            "justifyContent": "flex-start",
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#0098BA",
+              "fontFamily": "Montserrat",
+              "fontSize": 15,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginBottom": 15,
+            }
+          }
+        >
+          Confirm new password
+        </Text>
+      </View>
+      <View
+        style={
+          [
+            {
+              "backgroundColor": "#FFFFFF",
+              "borderRadius": 6,
+              "borderWidth": 1,
+              "height": 50,
+              "marginBottom": 15,
+              "padding": 5,
+              "width": 365,
+            },
+            {
+              "borderColor": "#0098BA",
+            },
+          ]
+        }
+        testID="registertext-card"
+      >
+        <TextInput
+          onChangeText={[Function]}
+          secureTextEntry={true}
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "height": 40,
+              "lineHeight": 17,
+            }
+          }
+          value=""
+        />
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+              "position": "absolute",
+              "right": 20,
+              "top": "100%",
+              "transform": [
+                {
+                  "translateY": -15,
+                },
+              ],
+            }
+          }
+          testID="registertest-button"
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/eye.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "height": 10,
+                "width": 16,
+              }
+            }
+            testID="register-eye"
+          />
+        </View>
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "justifyContent": "center",
+        "marginTop": 250,
+      }
+    }
+  >
+    <View
+      testID="register-button"
+    >
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 30,
+            "opacity": 1,
+            "width": 365,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          Next
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

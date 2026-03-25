@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TabBarText component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "justifyContent": "center",
+    }
+  }
+  testID="tabBar-test"
+>
+  <Text
+    style={
+      {
+        "color": "#F36F21",
+        "fontFamily": "montserrat",
+        "fontSize": 13,
+        "fontWeight": "600",
+        "lineHeight": 14.63,
+        "textAlign": "center",
+      }
+    }
+    testID="tabbar-card"
+  >
+    demo
+  </Text>
+</View>
+`;

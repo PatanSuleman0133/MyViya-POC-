@@ -1,0 +1,46 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PhoneBookScreen screen for snap shot 1`] = `
+<View
+  style={
+    {
+      "flex": 1,
+    }
+  }
+  testID="phone-book"
+>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/PhoneBookImage.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "height": 511,
+        "marginTop": 50,
+        "width": 393,
+      }
+    }
+    testID="phonebook-image"
+  />
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/PhoneBookTrack.png",
+      }
+    }
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "height": 39,
+        "marginTop": 70,
+        "width": 414,
+      }
+    }
+    testID="phonebook-track"
+  />
+</View>
+`;

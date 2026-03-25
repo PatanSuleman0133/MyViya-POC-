@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`fetchliveDataSaga should match snapshot for live event data fetch failure 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      undefined,
+    ],
+    "context": null,
+    "fn": [MockFunction],
+  },
+  "type": "CALL",
+}
+`;
+
+exports[`fetchliveDataSaga should match snapshot for live event data fetch failure 2`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "action": {
+      "payload": "Failed to fetch live event data",
+      "type": "FAILURE_LIVE",
+    },
+    "channel": undefined,
+  },
+  "type": "PUT",
+}
+`;
+
+exports[`liveFetchDataSaga should match snapshot for liveFetchDataSaga 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      "REQUEST_LIVE",
+      [Function],
+    ],
+    "context": null,
+    "fn": [Function],
+  },
+  "type": "FORK",
+}
+`;

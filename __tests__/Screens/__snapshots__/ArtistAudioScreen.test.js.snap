@@ -1,0 +1,185 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArtistAudioScreen for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="audio-screen"
+>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 55,
+        "marginTop": 24,
+        "width": 352,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 20,
+          "fontWeight": "700",
+          "lineHeight": 24.38,
+          "textAlign": "center",
+        }
+      }
+    >
+      Test Song
+    </Text>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#7F7770",
+        "fontFamily": "montserrat",
+        "fontSize": 16,
+        "fontWeight": "400",
+        "lineHeight": 19.5,
+        "marginLeft": 26,
+        "marginTop": 8,
+      }
+    }
+  >
+    Viya
+  </Text>
+  <Image
+    source="mock-music-track"
+    style={
+      {
+        "height": 19,
+        "marginLeft": 26,
+        "marginTop": 22,
+        "width": 355,
+      }
+    }
+    testID="music-track"
+  />
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "height": 17,
+        "justifyContent": "space-between",
+        "marginLeft": 26,
+        "marginTop": 2,
+        "width": 355,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontSize": 14,
+          "fontWeight": "500",
+          "lineHeight": 16.71,
+        }
+      }
+    >
+      8:46
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontSize": 14,
+          "fontWeight": "500",
+          "lineHeight": 16.71,
+        }
+      }
+    >
+      15:40
+    </Text>
+  </View>
+  <Image
+    source="mock-music-frame"
+    style={
+      {
+        "alignSelf": "center",
+        "height": 80,
+        "marginTop": 20,
+        "width": 292,
+      }
+    }
+    testID="frame-image"
+  />
+  <View
+    collapsable={false}
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "borderTopLeftRadius": 20,
+        "borderTopRightRadius": 20,
+        "bottom": 0,
+        "height": 589,
+        "position": "absolute",
+        "transform": [
+          {
+            "translateY": 540,
+          },
+        ],
+        "width": "100%",
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+      testID="toggle-button"
+    >
+      <Image
+        source="mock-up-icon"
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#FDF5F0",
+            "borderTopLeftRadius": 20,
+            "borderTopRightRadius": 20,
+            "height": 52,
+            "width": 129.27,
+          }
+        }
+        testID="toggle-icon"
+      />
+    </View>
+  </View>
+</View>
+`;

@@ -1,0 +1,472 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TransactionScreenBillData Component for snapshot 1`] = `
+<View
+  testID="transactionscreen-billdata"
+>
+  <Text
+    style={
+      {
+        "color": "#4E4540",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "marginLeft": 15,
+        "marginTop": 15,
+      }
+    }
+  >
+    Bills
+  </Text>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 6,
+        "elevation": 9,
+        "height": 408,
+        "justifyContent": "center",
+        "marginTop": 15,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 374,
+      }
+    }
+  >
+    <RCTScrollView
+      contentContainerStyle={
+        {
+          "alignSelf": "center",
+          "marginBottom": 10,
+          "width": 354,
+        }
+      }
+      data={
+        [
+          {
+            "amount": "$200",
+            "dueDate": "2024-01-15",
+            "month": "January",
+          },
+          {
+            "amount": "$180",
+            "dueDate": "2024-02-15",
+            "month": "February",
+          },
+        ]
+      }
+      getItem={[Function]}
+      getItemCount={[Function]}
+      keyExtractor={[Function]}
+      onContentSizeChange={[Function]}
+      onLayout={[Function]}
+      onMomentumScrollBegin={[Function]}
+      onMomentumScrollEnd={[Function]}
+      onScroll={[Function]}
+      onScrollBeginDrag={[Function]}
+      onScrollEndDrag={[Function]}
+      removeClippedSubviews={false}
+      renderItem={[Function]}
+      scrollEventThrottle={0.0001}
+      stickyHeaderIndices={[]}
+      testID="transactionscreen-flatlist"
+      viewabilityConfigCallbackPairs={[]}
+    >
+      <View>
+        <View
+          onFocusCapture={[Function]}
+          onLayout={[Function]}
+          style={null}
+        >
+          <View>
+            <View
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "flexDirection": "row",
+                  "height": 38,
+                  "justifyContent": "space-between",
+                  "marginTop": 5,
+                  "opacity": 1,
+                  "padding": 5,
+                  "width": 338,
+                }
+              }
+              testID="transaction-mini-card"
+            >
+              <View
+                style={
+                  {
+                    "width": 100,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#7F7770",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 17,
+                      "marginBottom": 3,
+                    }
+                  }
+                >
+                  Month
+                </Text>
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#7F7770",
+                        "fontFamily": "montserrat",
+                        "fontSize": 12,
+                        "fontWeight": "400",
+                        "lineHeight": 17,
+                        "marginBottom": 3,
+                      },
+                      {
+                        "color": "#4E4540",
+                        "fontWeight": "700",
+                      },
+                    ]
+                  }
+                >
+                  January
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "width": 100,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#7F7770",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 17,
+                      "marginBottom": 3,
+                    }
+                  }
+                >
+                  Amount
+                </Text>
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#7F7770",
+                        "fontFamily": "montserrat",
+                        "fontSize": 12,
+                        "fontWeight": "400",
+                        "lineHeight": 17,
+                        "marginBottom": 3,
+                      },
+                      {
+                        "color": "#4E4540",
+                        "fontWeight": "700",
+                      },
+                    ]
+                  }
+                >
+                  $200
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "width": 100,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#7F7770",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 17,
+                      "marginBottom": 3,
+                    }
+                  }
+                >
+                  Due Date
+                </Text>
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#7F7770",
+                        "fontFamily": "montserrat",
+                        "fontSize": 12,
+                        "fontWeight": "400",
+                        "lineHeight": 17,
+                        "marginBottom": 3,
+                      },
+                      {
+                        "color": "#4E4540",
+                        "fontWeight": "700",
+                      },
+                    ]
+                  }
+                >
+                  2024-01-15
+                </Text>
+              </View>
+              <Image
+                source={
+                  {
+                    "uri": "https://example.com/image.png",
+                  }
+                }
+                testID="mini-data-image"
+              />
+            </View>
+            <View
+              style={
+                {
+                  "borderColor": "#F4F4F4",
+                  "borderWidth": 1,
+                  "height": 1,
+                  "marginBottom": 12,
+                  "marginTop": 12,
+                  "width": 354,
+                }
+              }
+              testID="transaction-line"
+            />
+          </View>
+        </View>
+        <View
+          onFocusCapture={[Function]}
+          onLayout={[Function]}
+          style={null}
+        >
+          <View>
+            <View
+              accessibilityState={
+                {
+                  "busy": undefined,
+                  "checked": undefined,
+                  "disabled": undefined,
+                  "expanded": undefined,
+                  "selected": undefined,
+                }
+              }
+              accessibilityValue={
+                {
+                  "max": undefined,
+                  "min": undefined,
+                  "now": undefined,
+                  "text": undefined,
+                }
+              }
+              accessible={true}
+              collapsable={false}
+              focusable={true}
+              onClick={[Function]}
+              onResponderGrant={[Function]}
+              onResponderMove={[Function]}
+              onResponderRelease={[Function]}
+              onResponderTerminate={[Function]}
+              onResponderTerminationRequest={[Function]}
+              onStartShouldSetResponder={[Function]}
+              style={
+                {
+                  "alignItems": "center",
+                  "alignSelf": "center",
+                  "flexDirection": "row",
+                  "height": 38,
+                  "justifyContent": "space-between",
+                  "marginTop": 5,
+                  "opacity": 1,
+                  "padding": 5,
+                  "width": 338,
+                }
+              }
+              testID="transaction-mini-card"
+            >
+              <View
+                style={
+                  {
+                    "width": 100,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#7F7770",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 17,
+                      "marginBottom": 3,
+                    }
+                  }
+                >
+                  Month
+                </Text>
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#7F7770",
+                        "fontFamily": "montserrat",
+                        "fontSize": 12,
+                        "fontWeight": "400",
+                        "lineHeight": 17,
+                        "marginBottom": 3,
+                      },
+                      {
+                        "color": "#4E4540",
+                        "fontWeight": "700",
+                      },
+                    ]
+                  }
+                >
+                  February
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "width": 100,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#7F7770",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 17,
+                      "marginBottom": 3,
+                    }
+                  }
+                >
+                  Amount
+                </Text>
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#7F7770",
+                        "fontFamily": "montserrat",
+                        "fontSize": 12,
+                        "fontWeight": "400",
+                        "lineHeight": 17,
+                        "marginBottom": 3,
+                      },
+                      {
+                        "color": "#4E4540",
+                        "fontWeight": "700",
+                      },
+                    ]
+                  }
+                >
+                  $180
+                </Text>
+              </View>
+              <View
+                style={
+                  {
+                    "width": 100,
+                  }
+                }
+              >
+                <Text
+                  style={
+                    {
+                      "color": "#7F7770",
+                      "fontFamily": "montserrat",
+                      "fontSize": 12,
+                      "fontWeight": "400",
+                      "lineHeight": 17,
+                      "marginBottom": 3,
+                    }
+                  }
+                >
+                  Due Date
+                </Text>
+                <Text
+                  style={
+                    [
+                      {
+                        "color": "#7F7770",
+                        "fontFamily": "montserrat",
+                        "fontSize": 12,
+                        "fontWeight": "400",
+                        "lineHeight": 17,
+                        "marginBottom": 3,
+                      },
+                      {
+                        "color": "#4E4540",
+                        "fontWeight": "700",
+                      },
+                    ]
+                  }
+                >
+                  2024-02-15
+                </Text>
+              </View>
+              <Image
+                source={
+                  {
+                    "uri": "https://example.com/image.png",
+                  }
+                }
+                testID="mini-data-image"
+              />
+            </View>
+          </View>
+        </View>
+      </View>
+    </RCTScrollView>
+  </View>
+</View>
+`;

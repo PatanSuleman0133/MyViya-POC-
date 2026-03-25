@@ -1,0 +1,74 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyplanScreen2imageCard component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#F4F4F4",
+      "borderRadius": 6,
+      "height": 150,
+      "justifyContent": "center",
+      "opacity": 1,
+      "width": 181,
+    }
+  }
+  testID="myplan2screen-imagecard"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "height": 70,
+        "width": 70,
+      }
+    }
+    testID="myplan2screen-image"
+  />
+  <Text
+    style={
+      {
+        "color": "#4E4540",
+        "fontFamily": "montserrat",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "lineHeight": 14.63,
+        "marginTop": 10,
+      }
+    }
+  >
+    demo
+  </Text>
+</View>
+`;

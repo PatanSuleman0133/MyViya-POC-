@@ -1,0 +1,276 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SecuritySettings for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="security-screen"
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 14,
+        "elevation": 10,
+        "height": 122,
+        "justifyContent": "center",
+        "marginTop": 20,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 373,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 38,
+          "width": 345,
+        }
+      }
+      testID="securityscreen-card"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/FaceId.png",
+          }
+        }
+        style={
+          {
+            "height": 30,
+            "marginRight": 10,
+            "width": 30,
+          }
+        }
+        testID="securityscreencard-image"
+      />
+      <View
+        style={
+          {
+            "height": 38,
+            "marginLeft": 5,
+            "marginRight": 10,
+            "width": 220,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Face unlock & Biometircs
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+              },
+              {
+                "color": "#7F7770",
+                "fontSize": 12,
+                "fontWeight": "400",
+              },
+            ]
+          }
+        >
+          Enable or disable finger pirnt, face ID
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "marginLeft": 10,
+          }
+        }
+      >
+        <RCTSwitch
+          accessibilityRole="switch"
+          onChange={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          onTintColor="#0098BA"
+          style={
+            [
+              {
+                "height": 31,
+                "width": 51,
+              },
+              [
+                {
+                  "transform": [
+                    {
+                      "scaleX": 0.85,
+                    },
+                    {
+                      "scaleY": 0.8,
+                    },
+                  ],
+                },
+                {
+                  "backgroundColor": "#D9D9D9",
+                  "borderRadius": 16,
+                },
+              ],
+            ]
+          }
+          testID="card-switch"
+          thumbTintColor="#FFFFFF"
+          tintColor="#D9D9D9"
+          value={false}
+        />
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "borderColor": "#979797",
+          "borderWidth": 0.5,
+          "marginBottom": 5,
+          "marginTop": 5,
+          "width": 345,
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 38,
+          "width": 345,
+        }
+      }
+      testID="securityscreen-card"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Pushnotification.png",
+          }
+        }
+        style={
+          {
+            "height": 30,
+            "marginRight": 10,
+            "width": 30,
+          }
+        }
+        testID="securityscreencard-image"
+      />
+      <View
+        style={
+          {
+            "height": 38,
+            "marginLeft": 5,
+            "marginRight": 10,
+            "width": 220,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Push Notifications
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+              },
+              {
+                "color": "#7F7770",
+                "fontSize": 12,
+                "fontWeight": "400",
+              },
+            ]
+          }
+        >
+          Enable or disable push notifications
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "marginLeft": 10,
+          }
+        }
+      >
+        <RCTSwitch
+          accessibilityRole="switch"
+          onChange={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          onTintColor="#0098BA"
+          style={
+            [
+              {
+                "height": 31,
+                "width": 51,
+              },
+              [
+                {
+                  "transform": [
+                    {
+                      "scaleX": 0.85,
+                    },
+                    {
+                      "scaleY": 0.8,
+                    },
+                  ],
+                },
+                {
+                  "backgroundColor": "#D9D9D9",
+                  "borderRadius": 16,
+                },
+              ],
+            ]
+          }
+          testID="card-switch"
+          thumbTintColor="#FFFFFF"
+          tintColor="#D9D9D9"
+          value={false}
+        />
+      </View>
+    </View>
+  </View>
+</View>
+`;

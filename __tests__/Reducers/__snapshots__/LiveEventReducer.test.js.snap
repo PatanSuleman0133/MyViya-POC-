@@ -1,0 +1,16 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`dataReducer should match the snapshot for FETCH_LIVEEVENTDATA_SUCCESS 1`] = `
+{
+  "error": null,
+  "liveEventdata": [
+    {
+      "name": "Event 1",
+    },
+    {
+      "name": "Event 2",
+    },
+  ],
+  "loading": false,
+}
+`;

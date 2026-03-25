@@ -1,0 +1,637 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Register screen for snapshot 1`] = `
+<RCTScrollView
+  contentContainerStyle={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flexGrow": 1,
+    }
+  }
+  showsVerticalScrollIndicator={false}
+>
+  <View>
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/Track1.png",
+        }
+      }
+      style={
+        {
+          "height": 70,
+          "marginBottom": 10,
+          "resizeMode": "contain",
+          "top": 4,
+          "width": 374,
+        }
+      }
+      testID="track-image"
+    />
+    <View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            Customer number
+          </Text>
+          <Text
+            style={
+              {
+                "color": "tomato",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "paddingLeft": 3,
+              }
+            }
+          >
+            *
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            Statement code
+          </Text>
+          <Text
+            style={
+              {
+                "color": "tomato",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "paddingLeft": 3,
+              }
+            }
+          >
+            *
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            User ID
+          </Text>
+          <Text
+            style={
+              {
+                "color": "tomato",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "paddingLeft": 3,
+              }
+            }
+          >
+            *
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            First name
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            Last name
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            Primary email
+          </Text>
+          <Text
+            style={
+              {
+                "color": "tomato",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "paddingLeft": 3,
+              }
+            }
+          >
+            *
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            Secondary email
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+      <View
+        testID="register-text"
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+              "justifyContent": "flex-start",
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#0098BA",
+                "fontFamily": "Montserrat",
+                "fontSize": 15,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginBottom": 15,
+              }
+            }
+          >
+            Phone number
+          </Text>
+        </View>
+        <View
+          style={
+            [
+              {
+                "backgroundColor": "#FFFFFF",
+                "borderRadius": 6,
+                "borderWidth": 1,
+                "height": 50,
+                "marginBottom": 15,
+                "padding": 5,
+                "width": 365,
+              },
+              {
+                "borderColor": "#0098BA",
+              },
+            ]
+          }
+          testID="registertext-card"
+        >
+          <TextInput
+            onChangeText={[Function]}
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "height": 40,
+                "lineHeight": 17,
+              }
+            }
+            value=""
+          />
+        </View>
+      </View>
+    </View>
+    <View
+      testID="register-button"
+    >
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 30,
+            "opacity": 1,
+            "width": 365,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          Next
+        </Text>
+      </View>
+    </View>
+  </View>
+</RCTScrollView>
+`;

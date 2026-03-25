@@ -1,0 +1,134 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PayBillPop component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignSelf": "center",
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 16,
+      "elevation": 10,
+      "height": 232,
+      "marginTop": "50%",
+      "position": "absolute",
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "height": 0,
+        "width": 0,
+      },
+      "shadowOpacity": 0.25,
+      "shadowRadius": 10,
+      "width": 359,
+    }
+  }
+  testID="paybill-pop"
+>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#0098BA",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "marginTop": 22,
+      }
+    }
+  >
+    Enter partpay amount
+  </Text>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#4E4540",
+        "fontSize": 12,
+        "fontWeight": "400",
+        "lineHeight": 17,
+        "marginTop": 13,
+      }
+    }
+  >
+    Postpaid
+  </Text>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "fontFamily": "montserrat",
+        "fontSize": 24,
+        "fontWeight": "700",
+        "marginTop": 22,
+      }
+    }
+  >
+    45
+  </Text>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "marginTop": 30,
+      }
+    }
+  >
+    <View>
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 16,
+            "marginTop": 5,
+            "opacity": 1,
+            "width": 319,
+          }
+        }
+        testID="login-button"
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          name
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

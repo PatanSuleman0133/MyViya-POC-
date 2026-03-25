@@ -1,0 +1,257 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ChangeEmail screen for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="change-email"
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "borderBottomWidth": 0.5,
+        "borderColor": "#979797",
+        "flexDirection": "row",
+        "height": 100,
+        "marginTop": 5,
+        "padding": 10,
+        "width": 375,
+      }
+    }
+    testID="change-screen-card"
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/InvoiceLogo.png",
+        }
+      }
+      style={
+        {
+          "height": 25,
+          "marginRight": 25,
+          "width": 54,
+        }
+      }
+      testID="image"
+    />
+    <View>
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17.07,
+          }
+        }
+      >
+        67890
+      </Text>
+      <Text
+        style={
+          [
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17.07,
+            },
+            {
+              "fontSize": 12,
+              "fontWeight": "400",
+              "lineHeight": 14.63,
+            },
+          ]
+        }
+      >
+        +91 
+        12345
+      </Text>
+    </View>
+  </View>
+  <View
+    testID="change-selector"
+  >
+    <View
+      style={
+        {
+          "alignSelf": "center",
+          "height": 83,
+          "justifyContent": "space-between",
+          "marginTop": 15,
+          "width": 374,
+        }
+      }
+      testID="paymentscreen-testcard"
+    >
+      <Text
+        style={
+          {
+            "color": "#0098BA",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+          }
+        }
+      >
+        Select email you wish to change
+      </Text>
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "borderColor": "#0098BA",
+            "borderRadius": 6,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "height": 50,
+            "justifyContent": "space-between",
+            "padding": 13,
+            "width": 374,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#7F7770",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Select
+        </Text>
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+            }
+          }
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/Triangle.png",
+              }
+            }
+            style={
+              {
+                "height": 10,
+                "width": 16,
+              }
+            }
+            testID="paymentscreentextcard-image"
+          />
+        </View>
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "position": "absolute",
+        "top": "80%",
+      }
+    }
+  >
+    <View
+      testID="register-button"
+    >
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 30,
+            "opacity": 1,
+            "width": 365,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          Change Email ID
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

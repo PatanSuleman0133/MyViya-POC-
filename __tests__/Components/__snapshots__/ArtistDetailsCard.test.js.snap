@@ -1,0 +1,420 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArtistDetailsCard component For Snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "height": 235,
+      "marginLeft": 14,
+      "marginTop": 20,
+      "width": 375,
+    }
+  }
+  testID="artist-details-card"
+>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "height": 70,
+        "width": 250,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "uri": "https://example.com/artist.png",
+        }
+      }
+      style={
+        {
+          "height": 70,
+          "marginRight": 8,
+          "width": 70,
+        }
+      }
+      testID="cardimage"
+    />
+    <View>
+      <Text
+        style={
+          {
+            "color": "#000000",
+            "fontFamily": "montserrat",
+            "fontSize": 18,
+            "fontWeight": "700",
+            "lineHeight": 21.94,
+          }
+        }
+      >
+        Artist Name
+      </Text>
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "montserrat",
+              "fontSize": 13.2,
+              "fontWeight": "500",
+              "lineHeight": 19.93,
+            },
+            {
+              "color": "#4E4540",
+            },
+          ]
+        }
+      >
+        Full Artist Name
+      </Text>
+      <View
+        style={
+          {
+            "flexDirection": "row",
+          }
+        }
+      >
+        <View
+          accessibilityState={
+            {
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
+            }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onClick={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+          style={
+            {
+              "opacity": 1,
+            }
+          }
+        >
+          <Text
+            style={
+              [
+                {
+                  "fontFamily": "montserrat",
+                  "fontSize": 13.2,
+                  "fontWeight": "500",
+                  "lineHeight": 19.93,
+                },
+                {
+                  "color": "#0098BA",
+                },
+              ]
+            }
+          >
+            #Hashtag1
+          </Text>
+        </View>
+        <Text
+          style={
+            [
+              {
+                "fontFamily": "montserrat",
+                "fontSize": 13.2,
+                "fontWeight": "500",
+                "lineHeight": 19.93,
+              },
+              {
+                "color": "#0098BA",
+              },
+            ]
+          }
+        >
+          #Hashtag2
+        </Text>
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 149,
+        "marginTop": 15,
+        "width": 375,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 13.2,
+          "fontWeight": "400",
+          "lineHeight": 18,
+        }
+      }
+    >
+      Body text 1
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 13.2,
+          "fontWeight": "400",
+          "lineHeight": 18,
+        }
+      }
+    >
+      Body text 2
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 13.2,
+          "fontWeight": "400",
+          "lineHeight": 18,
+        }
+      }
+    >
+      Body text 3
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 13.2,
+          "fontWeight": "400",
+          "lineHeight": 18,
+        }
+      }
+    >
+      Body text 4
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 13.2,
+          "fontWeight": "400",
+          "lineHeight": 18,
+        }
+      }
+    >
+      Body text 5
+    </Text>
+    <View
+      style={
+        {
+          "flexDirection": "row",
+          "height": 48,
+          "marginTop": 17,
+          "width": 375,
+        }
+      }
+    >
+      <View>
+        <View
+          style={
+            {
+              "flexDirection": "row",
+            }
+          }
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/instagram.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "height": 21,
+                "marginTop": 10,
+                "width": 21,
+              }
+            }
+            testID="card-image"
+          />
+          <Text
+            style={
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 13,
+                "fontWeight": "700",
+                "lineHeight": 14.63,
+                "marginLeft": 3,
+                "marginTop": 13,
+              }
+            }
+          >
+            Instagram
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginLeft": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+            }
+          }
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/facebook.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "height": 21,
+                "marginTop": 10,
+                "width": 21,
+              }
+            }
+            testID="card-image"
+          />
+          <Text
+            style={
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 13,
+                "fontWeight": "700",
+                "lineHeight": 14.63,
+                "marginLeft": 3,
+                "marginTop": 13,
+              }
+            }
+          >
+            Facebook
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginLeft": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+            }
+          }
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/tiktok.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "height": 21,
+                "marginTop": 10,
+                "width": 21,
+              }
+            }
+            testID="card-image"
+          />
+          <Text
+            style={
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 13,
+                "fontWeight": "700",
+                "lineHeight": 14.63,
+                "marginLeft": 3,
+                "marginTop": 13,
+              }
+            }
+          >
+            TikTok
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "marginLeft": 15,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "row",
+            }
+          }
+        >
+          <Image
+            source={
+              {
+                "testUri": "../../../src/Assets/Images/twitter.png",
+              }
+            }
+            style={
+              {
+                "backgroundColor": "#FFFFFF",
+                "height": 21,
+                "marginTop": 10,
+                "width": 21,
+              }
+            }
+            testID="card-image"
+          />
+          <Text
+            style={
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 13,
+                "fontWeight": "700",
+                "lineHeight": 14.63,
+                "marginLeft": 3,
+                "marginTop": 13,
+              }
+            }
+          >
+            Twitter
+          </Text>
+        </View>
+      </View>
+    </View>
+  </View>
+</View>
+`;

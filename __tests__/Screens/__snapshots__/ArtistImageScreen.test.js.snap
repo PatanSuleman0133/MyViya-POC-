@@ -1,0 +1,22 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArtistImageScreen screen for snapshot 1`] = `
+<View
+  testID="image-screen"
+>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/GalleryImage.png",
+      }
+    }
+    style={
+      {
+        "height": "100%",
+        "width": "100%",
+      }
+    }
+    testID="artist-image"
+  />
+</View>
+`;

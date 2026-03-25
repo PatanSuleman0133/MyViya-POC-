@@ -1,0 +1,75 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HelpSectionCard component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#F4F4F4",
+      "borderRadius": 8,
+      "height": 120,
+      "justifyContent": "center",
+      "opacity": 1,
+      "width": 150,
+    }
+  }
+  testID="button"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "height": 32,
+        "width": 32,
+      }
+    }
+    testID="image"
+  />
+  <Text
+    style={
+      {
+        "color": "#4E450",
+        "fontFamily": "montserrat",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "marginTop": 5,
+        "textAlign": "center",
+      }
+    }
+  >
+    khan
+  </Text>
+</View>
+`;

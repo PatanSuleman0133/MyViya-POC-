@@ -1,0 +1,41 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AudioScreenCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "alignSelf": "center",
+      "borderRadius": 25,
+      "height": 320,
+      "justifyContent": "center",
+      "marginTop": 20,
+      "width": 355,
+    }
+  }
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/reel-image.png",
+      }
+    }
+    testID="image1"
+  />
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "height": 131,
+        "position": "absolute",
+        "width": 103,
+      }
+    }
+    testID="image2"
+  />
+</View>
+`;

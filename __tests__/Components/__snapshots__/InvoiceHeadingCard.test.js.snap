@@ -1,0 +1,68 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`InvoiceHeadingCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "borderBottomWidth": 2,
+      "borderColor": "#F4F4F4",
+      "flexDirection": "row",
+      "height": 70,
+      "justifyContent": "space-between",
+      "width": 340,
+    }
+  }
+>
+  <View>
+    <Text
+      style={
+        {
+          "color": "#0098BA",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Invoice
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "color": "#0098BA",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+          },
+          {
+            "color": "#7F7770",
+            "fontSize": 12,
+            "fontWeight": "400",
+          },
+        ]
+      }
+    >
+      ORIGINAL
+    </Text>
+  </View>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "center",
+        "height": 23.61,
+        "width": 51,
+      }
+    }
+    testID="card-image"
+  />
+</View>
+`;

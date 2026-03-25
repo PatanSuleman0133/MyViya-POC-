@@ -1,0 +1,101 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyAccountScreenDropCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignSelf": "center",
+      "height": 83,
+      "justifyContent": "space-between",
+      "marginTop": 15,
+      "width": 374,
+    }
+  }
+  testID="myaccountscreen-drop"
+>
+  <Text
+    style={
+      {
+        "color": "#0098BA",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+      }
+    }
+  >
+    Switch your account statement
+  </Text>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "alignItems": "center",
+        "borderColor": "#005EAD",
+        "borderRadius": 6,
+        "borderWidth": 1,
+        "flexDirection": "row",
+        "height": 50,
+        "justifyContent": "space-between",
+        "opacity": 1,
+        "paddingHorizontal": 10,
+        "width": 374,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      demo
+    </Text>
+    <Image
+      source={
+        {
+          "uri": "https://example.com/image1.png",
+        }
+      }
+      style={
+        {
+          "height": 10,
+          "width": 16,
+        }
+      }
+      testID="myaccountscreen-logo"
+    />
+  </View>
+</View>
+`;

@@ -1,0 +1,171 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ArtistDetailsOptions component For snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+      "height": 46,
+      "width": 375,
+    }
+  }
+  testID="artist-options"
+>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "opacity": 1,
+      }
+    }
+    testID="press1"
+  >
+    <Image
+      source={
+        {
+          "uri": "reels-on-image",
+        }
+      }
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "height": 46,
+          "marginRight": 8,
+          "width": 116,
+        }
+      }
+      testID="image1"
+    />
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "opacity": 1,
+      }
+    }
+    testID="press2"
+  >
+    <Image
+      source={
+        {
+          "uri": "songs-off-image",
+        }
+      }
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "height": 46,
+          "marginRight": 8,
+          "width": 116,
+        }
+      }
+      testID="image2"
+    />
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "opacity": 1,
+      }
+    }
+    testID="press3"
+  >
+    <Image
+      source={
+        {
+          "uri": "gallery-on-image",
+        }
+      }
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "height": 46,
+          "marginRight": 8,
+          "width": 116,
+        }
+      }
+      testID="image3"
+    />
+  </View>
+</View>
+`;

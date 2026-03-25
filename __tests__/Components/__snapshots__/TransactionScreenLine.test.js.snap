@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TransactionScreenLine component for snapshot 1`] = `
+<View
+  style={
+    {
+      "borderColor": "#F4F4F4",
+      "borderWidth": 1,
+      "height": 1,
+      "marginBottom": 12,
+      "marginTop": 12,
+      "width": 354,
+    }
+  }
+  testID="transaction-line"
+/>
+`;

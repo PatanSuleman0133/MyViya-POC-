@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PayBillScreenTotalCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignSelf": "center",
+      "flexDirection": "row",
+      "height": 25,
+      "justifyContent": "space-between",
+      "width": 374,
+    }
+  }
+  testID="paymillscreen-total"
+>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#4E4540",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+      }
+    }
+  >
+    TOTAL AMOUNT
+  </Text>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#000000",
+        "fontFamily": "montserrat",
+        "fontSize": 21,
+        "fontWeight": "700",
+      }
+    }
+  >
+    23
+  </Text>
+</View>
+`;

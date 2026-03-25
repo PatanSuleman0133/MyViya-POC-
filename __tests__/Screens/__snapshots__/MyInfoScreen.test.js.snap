@@ -1,0 +1,640 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyInfoScreen for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="myinfo-screen"
+>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 580,
+        "justifyContent": "space-between",
+        "marginTop": 20,
+        "width": 364,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "height": 299,
+          "width": 364,
+        }
+      }
+      testID="myinfo-datacard"
+    >
+      <Text
+        style={
+          {
+            "color": "#000000",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17.07,
+            "marginTop": 8,
+          }
+        }
+      >
+        12345
+      </Text>
+      <Text
+        style={
+          [
+            {
+              "color": "#000000",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17.07,
+              "marginTop": 8,
+            },
+            {
+              "color": "#4E4540",
+              "fontSize": 14,
+              "fontWeight": "600",
+              "lineHeight": 16,
+              "marginTop": 5,
+            },
+          ]
+        }
+      >
+        +91 
+        12345
+      </Text>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 358,
+          }
+        }
+      />
+      <View
+        style={
+          [
+            {
+              "marginBottom": 10,
+              "marginTop": 10,
+            },
+            {
+              "flexDirection": "row",
+            },
+          ]
+        }
+      >
+        <View>
+          <Text
+            style={
+              {
+                "color": "#7F7770",
+                "fontFamily": "montserrat",
+                "fontSize": 12,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              }
+            }
+          >
+            First name
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginTop": 5,
+              }
+            }
+          >
+            John
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "marginLeft": 30,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#7F7770",
+                "fontFamily": "montserrat",
+                "fontSize": 12,
+                "fontWeight": "400",
+                "lineHeight": 17,
+              }
+            }
+          >
+            Last name
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginTop": 5,
+              }
+            }
+          >
+            Doe
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 358,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "marginBottom": 10,
+            "marginTop": 10,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#7F7770",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Customer Number
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginTop": 5,
+            }
+          }
+          testID="customer-number"
+        >
+          987654321
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 358,
+          }
+        }
+      />
+      <View
+        style={
+          {
+            "marginBottom": 10,
+            "marginTop": 10,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#7F7770",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "400",
+              "lineHeight": 17,
+            }
+          }
+        >
+          Sequence Number
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginTop": 5,
+            }
+          }
+          testID="sequence-number"
+        >
+          987654321
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 358,
+          }
+        }
+      />
+    </View>
+    <View
+      style={
+        {
+          "height": 257,
+          "width": 364,
+        }
+      }
+      testID="myinfoscreen-navcard"
+    >
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 38,
+            "marginBottom": 8,
+            "opacity": 1,
+            "width": 364,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Mymail.png",
+            }
+          }
+          style={
+            {
+              "height": 24,
+              "width": 24,
+            }
+          }
+          testID="myinfo-mail"
+        />
+        <View>
+          <Text
+            style={
+              {
+                "color": "#7F7770",
+                "fontFamily": "montserrat",
+                "fontSize": 12,
+                "fontWeight": "500",
+                "lineHeight": 17,
+                "marginLeft": 10,
+              }
+            }
+          >
+            Email ID
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginLeft": 10,
+              }
+            }
+          >
+            john.doe@example.com
+          </Text>
+        </View>
+        <Text
+          style={
+            {
+              "color": "#FF8300",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "700",
+              "lineHeight": 14.63,
+              "marginLeft": 140,
+            }
+          }
+        >
+          EDIT
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 364,
+          }
+        }
+      />
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "flexDirection": "row",
+            "height": 72,
+            "marginBottom": 5,
+            "marginTop": 8,
+            "opacity": 1,
+            "width": 364,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Mylocation.png",
+            }
+          }
+          style={
+            {
+              "height": 24,
+              "width": 24,
+            }
+          }
+          testID="myinfo-location"
+        />
+        <View
+          style={
+            {
+              "height": 72,
+              "width": 273,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#7F7770",
+                "fontFamily": "montserrat",
+                "fontSize": 12,
+                "fontWeight": "500",
+                "lineHeight": 17,
+                "marginLeft": 10,
+              }
+            }
+          >
+            Billing Address
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#4E4540",
+                "fontFamily": "montserrat",
+                "fontSize": 14,
+                "fontWeight": "700",
+                "lineHeight": 17,
+                "marginLeft": 10,
+              }
+            }
+          >
+            #430 fort street,new settlement, george town, Guayana
+          </Text>
+        </View>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 364,
+          }
+        }
+      />
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 24,
+            "justifyContent": "flex-start",
+            "marginTop": 5,
+            "opacity": 1,
+            "width": 364,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Mypassword.png",
+            }
+          }
+          style={
+            {
+              "height": 24,
+              "width": 24,
+            }
+          }
+          testID="myinfo-password"
+        />
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginLeft": 10,
+            }
+          }
+        >
+          Change Password
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "borderColor": "#979797",
+            "borderWidth": 0.5,
+            "marginBottom": 10,
+            "marginTop": 10,
+            "width": 364,
+          }
+        }
+      />
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "height": 24,
+            "justifyContent": "flex-start",
+            "marginTop": 5,
+            "opacity": 1,
+            "width": 364,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Mysecurity.png",
+            }
+          }
+          style={
+            {
+              "height": 24,
+              "width": 24,
+            }
+          }
+          testID="myinfo-security"
+        />
+        <Text
+          style={
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 14,
+              "fontWeight": "700",
+              "lineHeight": 17,
+              "marginLeft": 10,
+            }
+          }
+        >
+          Security Settings
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

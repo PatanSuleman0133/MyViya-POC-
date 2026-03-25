@@ -1,0 +1,50 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LocalArtistSearchCard Component for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "borderColor": "#005EAD",
+      "borderRadius": 6,
+      "borderWidth": 1,
+      "flexDirection": "row",
+      "height": 40,
+      "width": 366,
+    }
+  }
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image.png",
+      }
+    }
+    style={
+      {
+        "backgroundColor": "#FFFFFF",
+        "height": 20,
+        "marginLeft": 10,
+        "marginTop": 8,
+        "width": 20,
+      }
+    }
+    testID="image"
+  />
+  <TextInput
+    onChangeText={[MockFunction]}
+    placeholder="Search Artist"
+    style={
+      {
+        "color": "#BDBDBD",
+        "fontFamily": "monserrat",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 19.2,
+        "marginLeft": 10,
+      }
+    }
+    value=""
+  />
+</View>
+`;

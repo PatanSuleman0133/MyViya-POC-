@@ -1,0 +1,89 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RegisterSuccess screen for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "borderColor": "lightgray",
+      "borderRadius": 14,
+      "borderWidth": 0.5,
+      "height": 228,
+      "width": 359,
+    }
+  }
+  testID="register-success"
+>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#0098BA",
+        "fontFamily": "gotham rounded",
+        "fontSize": 16,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "paddingTop": 73,
+      }
+    }
+  >
+    demo
+     
+  </Text>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "alignItems": "center",
+        "backgroundColor": "#F36F31",
+        "borderRadius": 6,
+        "height": 50,
+        "justifyContent": "center",
+        "marginBottom": 30,
+        "marginTop": 50,
+        "opacity": 1,
+        "width": 316,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontSize": 16,
+          "fontWeight": "bold",
+        }
+      }
+    >
+      Okay
+    </Text>
+  </View>
+</View>
+`;

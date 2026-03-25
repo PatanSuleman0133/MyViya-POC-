@@ -1,0 +1,172 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LocalEventCard component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "backgroundColor": "#0098BA",
+      "borderRadius": 6,
+      "height": 190,
+      "opacity": 1,
+      "width": 176,
+    }
+  }
+  testID="button"
+>
+  <RCTScrollView
+    horizontal={true}
+    showsHorizontalScrollIndicator={false}
+    style={
+      {
+        "borderRadius": 6,
+        "height": 132,
+        "width": 176,
+      }
+    }
+  >
+    <View>
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Image1.png",
+          }
+        }
+        style={
+          {
+            "height": 132,
+            "width": 176,
+          }
+        }
+        testID="cusImage"
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Image2.png",
+          }
+        }
+        style={
+          {
+            "height": 132,
+            "width": 176,
+          }
+        }
+        testID="cusImage"
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Image3.png",
+          }
+        }
+        style={
+          {
+            "height": 132,
+            "width": 176,
+          }
+        }
+        testID="cusImage"
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Image1.png",
+          }
+        }
+        style={
+          {
+            "height": 132,
+            "width": 176,
+          }
+        }
+        testID="cusImage"
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Image2.png",
+          }
+        }
+        style={
+          {
+            "height": 132,
+            "width": 176,
+          }
+        }
+        testID="cusImage"
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Image3.png",
+          }
+        }
+        style={
+          {
+            "height": 132,
+            "width": 176,
+          }
+        }
+        testID="cusImage"
+      />
+    </View>
+  </RCTScrollView>
+  <Text
+    style={
+      {
+        "alignSelf": "center",
+        "color": "#FFFFFF",
+        "fontFamily": "montserrat",
+        "fontSize": 20,
+        "fontWeight": "700",
+        "lineHeight": 24.38,
+        "marginBottom": 4,
+      }
+    }
+  >
+    Local Events
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#FFFFFF",
+        "fontFamily": "montserrat",
+        "fontSize": 12,
+        "fontWeight": "400",
+        "lineHeight": 14.63,
+        "marginBottom": 7,
+        "textAlign": "center",
+      }
+    }
+  >
+    View Upcoming Events
+  </Text>
+</View>
+`;

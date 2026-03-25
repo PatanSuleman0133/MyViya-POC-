@@ -1,0 +1,269 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StoreLocationScreen for snap shot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Map.png",
+      }
+    }
+    style={
+      {
+        "borderRadius": 6,
+        "height": 654,
+        "marginTop": 20,
+        "width": 374,
+      }
+    }
+    testID="store-location-map"
+  />
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "height": 40,
+        "justifyContent": "space-between",
+        "position": "absolute",
+        "top": "5%",
+        "width": 374,
+      }
+    }
+    testID="storeLocation-search"
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": 6,
+          "elevation": 10,
+          "flexDirection": "row",
+          "height": 41,
+          "justifyContent": "space-between",
+          "marginLeft": 8,
+          "opacity": 1,
+          "shadowColor": "#000",
+          "shadowOffset": {
+            "height": 0,
+            "width": 0,
+          },
+          "shadowOpacity": 0.25,
+          "shadowRadius": 10,
+          "width": 300,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#0C0C0C",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "500",
+            "lineHeight": 17.07,
+            "marginLeft": 10,
+          }
+        }
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/SearchIcon.png",
+          }
+        }
+        style={
+          {
+            "height": 20,
+            "marginRight": 5,
+            "width": 20,
+          }
+        }
+        testID="search-image"
+      />
+    </View>
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/Navigation.png",
+        }
+      }
+      style={
+        {
+          "height": 42,
+          "marginRight": 5,
+          "width": 42,
+        }
+      }
+      testID="nav-image"
+    />
+  </View>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Iam.png",
+      }
+    }
+    style={
+      {
+        "height": 88,
+        "position": "absolute",
+        "top": "16%",
+        "width": 112,
+      }
+    }
+    testID="store-location-iam"
+  />
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Point.png",
+      }
+    }
+    style={
+      {
+        "height": 77,
+        "position": "absolute",
+        "right": "15%",
+        "top": "16%",
+        "transform": [
+          {
+            "translateX": 500,
+          },
+        ],
+        "width": 77,
+      }
+    }
+    testID="store-location-point1"
+  />
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Point.png",
+      }
+    }
+    style={
+      {
+        "height": 77,
+        "position": "absolute",
+        "right": "10%",
+        "top": "45%",
+        "transform": [
+          {
+            "translateX": 500,
+          },
+        ],
+        "width": 77,
+      }
+    }
+    testID="store-location-point4"
+  />
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Point.png",
+      }
+    }
+    style={
+      {
+        "height": 77,
+        "position": "absolute",
+        "right": "20%",
+        "top": "70%",
+        "transform": [
+          {
+            "translateX": 500,
+          },
+        ],
+        "width": 77,
+      }
+    }
+    testID="store-location-point5"
+  />
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Point.png",
+      }
+    }
+    style={
+      {
+        "height": 77,
+        "left": "10%",
+        "position": "absolute",
+        "top": "25%",
+        "transform": [
+          {
+            "translateX": -500,
+          },
+        ],
+        "width": 77,
+      }
+    }
+    testID="store-location-point2"
+  />
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Point.png",
+      }
+    }
+    style={
+      {
+        "height": 77,
+        "left": "9%",
+        "position": "absolute",
+        "top": "55%",
+        "transform": [
+          {
+            "translateX": -500,
+          },
+        ],
+        "width": 77,
+      }
+    }
+    testID="store-location-point3"
+  />
+</View>
+`;

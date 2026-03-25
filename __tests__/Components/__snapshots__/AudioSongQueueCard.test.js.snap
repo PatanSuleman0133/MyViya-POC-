@@ -1,0 +1,94 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`AudioSongQueueCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flexDirection": "row",
+      "height": 102,
+      "marginTop": 3,
+      "width": 415,
+    }
+  }
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/reel-image.png",
+      }
+    }
+    style={
+      {
+        "height": 70,
+        "marginLeft": 15,
+        "marginTop": 15,
+        "width": 70,
+      }
+    }
+    testID="image1"
+  />
+  <View
+    style={
+      {
+        "height": 70,
+        "marginLeft": 10,
+        "marginTop": 15,
+        "width": 253,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 21,
+        }
+      }
+    >
+      suleman
+    </Text>
+    <View
+      style={
+        {
+          "flexDirection": "row",
+          "marginTop": 8,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "uri": "https://example.com/image1.png",
+          }
+        }
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "height": 16,
+            "marginRight": 5,
+            "width": 12,
+          }
+        }
+        testID="image2"
+      />
+      <Text
+        style={
+          {
+            "color": "#184466",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 20,
+          }
+        }
+      >
+        15 mins
+      </Text>
+    </View>
+  </View>
+</View>
+`;

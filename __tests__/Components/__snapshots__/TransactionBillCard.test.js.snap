@@ -1,0 +1,73 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TransactionBillCard component for snapshot 1`] = `
+<View
+  testID="transaction-bill"
+>
+  <Text
+    style={
+      {
+        "color": "4E4540",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "marginLeft": 15,
+        "marginTop": 15,
+      }
+    }
+  >
+    Bills
+  </Text>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 6,
+        "elevation": 9,
+        "height": 408,
+        "justifyContent": "center",
+        "marginTop": 15,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 374,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "uri": "https://example.com/image1.png",
+        }
+      }
+      style={
+        {
+          "height": 80,
+          "width": 80,
+        }
+      }
+      testID="transaction-bill-image"
+    />
+    <Text
+      style={
+        {
+          "color": "4E4540",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+          "marginLeft": 15,
+          "marginTop": 15,
+        }
+      }
+    >
+      Please select From date and To date 
+    </Text>
+  </View>
+</View>
+`;

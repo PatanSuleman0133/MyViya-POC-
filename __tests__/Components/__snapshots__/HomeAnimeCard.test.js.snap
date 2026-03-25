@@ -1,0 +1,123 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HomeAnimeCard Component for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 6,
+      "elevation": 10,
+      "height": 480,
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "height": 0,
+        "width": 0,
+      },
+      "shadowOpacity": 0.25,
+      "shadowRadius": 10,
+      "width": 388,
+    }
+  }
+  testID="Home-animee"
+>
+  <View
+    collapsable={false}
+    style={
+      {
+        "alignSelf": "center",
+        "flexDirection": "row",
+        "height": 25,
+        "marginBottom": 10,
+        "marginTop": 400,
+        "transform": [
+          {
+            "translateX": 500,
+          },
+        ],
+        "width": 219,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "alignSelf": "flex-start",
+          "color": "#9D9898",
+          "fontSize": 14,
+          "fontWeight": "400",
+          "marginRight": 5,
+        }
+      }
+    >
+      Need a Login?
+    </Text>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#F36F21",
+            "fontSize": 14,
+            "fontWeight": "700",
+          }
+        }
+      >
+        Register HERE!
+      </Text>
+    </View>
+  </View>
+  <Image
+    collapsable={false}
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/LoginNotification.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "center",
+        "height": 28,
+        "transform": [
+          {
+            "translateX": 500,
+          },
+        ],
+        "width": 261,
+      }
+    }
+    testID="image"
+  />
+</View>
+`;

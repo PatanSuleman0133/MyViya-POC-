@@ -1,0 +1,145 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TermsAndHelp component for snapshot 1`] = `
+<View
+  style={
+    {
+      "flexDirection": "row",
+      "justifyContent": "space-around",
+      "width": 388,
+    }
+  }
+  testID="terms-help"
+>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "flexDirection": "row",
+        "height": 20,
+        "justifyContent": "space-between",
+        "opacity": 1,
+        "width": 168,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/TermsandConditions.png",
+        }
+      }
+      style={
+        {
+          "height": 20,
+          "width": 20,
+        }
+      }
+      testID="term-image"
+    />
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "lineHeight": 17.07,
+        }
+      }
+    >
+      Terms & Conditions
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "flexDirection": "row",
+        "height": 20,
+        "justifyContent": "space-between",
+        "opacity": 1,
+        "width": 120,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/QuestionMark.png",
+        }
+      }
+      style={
+        {
+          "height": 20,
+          "width": 20,
+        }
+      }
+      testID="help-image"
+    />
+    <Text
+      style={
+        {
+          "color": "#FFFFFF",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "lineHeight": 17.07,
+        }
+      }
+    >
+      Help Section
+    </Text>
+  </View>
+</View>
+`;

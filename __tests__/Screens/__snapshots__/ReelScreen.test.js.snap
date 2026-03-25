@@ -1,0 +1,111 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`ReelScreen screen for snap shot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#000000",
+      "flex": 1,
+    }
+  }
+  testID="reel-screen"
+>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "opacity": 1,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/VideoBack.png",
+        }
+      }
+      style={
+        {
+          "height": 20,
+          "marginLeft": 20,
+          "marginTop": 80,
+          "width": 20,
+        }
+      }
+      testID="back-icon"
+    />
+  </View>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/Video.png",
+      }
+    }
+    style={
+      {
+        "height": 234,
+        "marginTop": "50%",
+        "width": "414",
+      }
+    }
+    testID="video-image"
+  />
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/VideoOptions.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "flex-end",
+        "backgroundColor": "#000000",
+        "marginRight": 15,
+        "marginTop": 150,
+      }
+    }
+    testID="video-option"
+  />
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/VideoTrack.png",
+      }
+    }
+    style={
+      {
+        "backgroundColor": "#020202",
+        "height": 70,
+        "width": 414,
+      }
+    }
+    testID="video-track"
+  />
+</View>
+`;

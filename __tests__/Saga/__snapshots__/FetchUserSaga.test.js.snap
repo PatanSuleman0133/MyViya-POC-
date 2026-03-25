@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`fetchUserSaga should match snapshot for fetch error 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      undefined,
+    ],
+    "context": null,
+    "fn": [MockFunction],
+  },
+  "type": "CALL",
+}
+`;
+
+exports[`fetchUserSaga should match snapshot for fetch error 2`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "action": {
+      "payload": "Failed to fetch user data",
+      "type": "FETCH_USER_FAILURE",
+    },
+    "channel": undefined,
+  },
+  "type": "PUT",
+}
+`;
+
+exports[`watchUserFetchSaga should match snapshot for watchUserFetchSaga 1`] = `
+{
+  "@@redux-saga/IO": true,
+  "combinator": false,
+  "payload": {
+    "args": [
+      "FETCH_USER_REQUEST",
+      [Function],
+    ],
+    "context": null,
+    "fn": [Function],
+  },
+  "type": "FORK",
+}
+`;

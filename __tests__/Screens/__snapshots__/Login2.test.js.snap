@@ -1,0 +1,459 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Login2 screen for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "marginBottom": 30,
+        "marginTop": 90,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/LoginFrame.png",
+        }
+      }
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "height": 58,
+          "marginTop": 35,
+          "width": 319,
+        }
+      }
+      testID="head-image"
+    />
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "marginTop": 40,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": 6,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "height": 55,
+            "marginBottom": 15,
+            "padding": 10,
+            "width": 319,
+          },
+          {
+            "borderColor": "#0098BA",
+          },
+        ]
+      }
+      testID="container"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/LoginMail.png",
+          }
+        }
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "height": 16,
+            "marginLeft": 10,
+            "marginRight": 10,
+            "marginTop": 7,
+            "width": 16,
+          }
+        }
+        testID="image"
+      />
+      <TextInput
+        onChangeText={[Function]}
+        placeholder="Email or User ID"
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#FFFFFF",
+            "color": "black",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "height": 50,
+            "lineHeight": 14.63,
+          }
+        }
+        value=""
+      />
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "marginTop": 40,
+      }
+    }
+  >
+    <View
+      style={
+        [
+          {
+            "backgroundColor": "#FFFFFF",
+            "borderRadius": 6,
+            "borderWidth": 1,
+            "flexDirection": "row",
+            "height": 55,
+            "marginBottom": 15,
+            "padding": 10,
+            "width": 319,
+          },
+          {
+            "borderColor": "#0098BA",
+          },
+        ]
+      }
+      testID="container"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/LoginPassword.png",
+          }
+        }
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "height": 16,
+            "marginLeft": 10,
+            "marginRight": 10,
+            "marginTop": 7,
+            "width": 16,
+          }
+        }
+        testID="image"
+      />
+      <TextInput
+        onChangeText={[Function]}
+        placeholder="Password"
+        secureTextEntry={true}
+        style={
+          {
+            "alignSelf": "center",
+            "backgroundColor": "#FFFFFF",
+            "color": "black",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "400",
+            "height": 50,
+            "lineHeight": 14.63,
+          }
+        }
+        value=""
+      />
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "marginTop": 40,
+            "opacity": 1,
+            "position": "absolute",
+            "right": 20,
+            "transform": [
+              {
+                "translateY": -15,
+              },
+            ],
+          }
+        }
+        testID="button"
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/eye.png",
+            }
+          }
+          style={
+            {
+              "backgroundColor": "#FFFFFF",
+              "height": 10,
+              "width": 16,
+            }
+          }
+          testID="eye-image"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "marginTop": 40,
+      }
+    }
+  >
+    <View>
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={true}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 16,
+            "marginTop": 5,
+            "opacity": 1,
+            "width": 319,
+          }
+        }
+        testID="login-button"
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          Sign In
+        </Text>
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "height": 20,
+        "marginTop": 10,
+        "width": 319,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "testUri": "../../../src/Assets/Images/CheckBox.png",
+        }
+      }
+      style={
+        {
+          "height": 16,
+          "marginRight": 10,
+          "width": 16,
+        }
+      }
+      testID="login-checkbox"
+    />
+    <Text
+      style={
+        {
+          "color": "#0098BA",
+          "marginRight": 46,
+        }
+      }
+    >
+      Keep me logged in
+    </Text>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "color": "#0098BA",
+              "marginRight": 46,
+            },
+            {
+              "fontSize": 15,
+              "fontWeight": "500",
+            },
+          ]
+        }
+      >
+        Forgot password?
+      </Text>
+    </View>
+  </View>
+  <View
+    style={
+      [
+        {
+          "flexDirection": "row",
+          "height": 20,
+          "marginTop": 10,
+          "width": 319,
+        },
+        {
+          "marginTop": 200,
+        },
+      ]
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontFamily": "gotham rounded",
+          "fontSize": 13,
+          "fontWeight": "325",
+          "lineHeight": 14.5,
+        }
+      }
+    >
+      Terms & Conditions
+    </Text>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#F36F21",
+            "fontSize": 15,
+            "fontWeight": "700",
+            "lineHeight": 16.8,
+            "marginLeft": 62,
+          }
+        }
+      >
+        New user ? Register
+      </Text>
+    </View>
+  </View>
+</View>
+`;

@@ -1,0 +1,140 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`RegisterText component for snapshot 1`] = `
+<View
+  testID="register-text"
+>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "justifyContent": "flex-start",
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#0098BA",
+          "fontFamily": "Montserrat",
+          "fontSize": 15,
+          "fontWeight": "700",
+          "lineHeight": 17,
+          "marginBottom": 15,
+        }
+      }
+    >
+      demo
+    </Text>
+    <Text
+      style={
+        {
+          "color": "tomato",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "paddingLeft": 3,
+        }
+      }
+    >
+      *
+    </Text>
+  </View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#FFFFFF",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "height": 50,
+          "marginBottom": 15,
+          "padding": 5,
+          "width": 365,
+        },
+        {
+          "borderColor": "red",
+        },
+      ]
+    }
+    testID="registertext-card"
+  >
+    <TextInput
+      editable={true}
+      onChangeText={[MockFunction]}
+      placeholder="enter"
+      secureTextEntry={true}
+      style={
+        {
+          "backgroundColor": "#FFFFFF",
+          "color": "#4E4540",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "height": 40,
+          "lineHeight": 17,
+        }
+      }
+      value="khan"
+    />
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+          "position": "absolute",
+          "right": 20,
+          "top": "100%",
+          "transform": [
+            {
+              "translateY": -15,
+            },
+          ],
+        }
+      }
+      testID="registertest-button"
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/eye.png",
+          }
+        }
+        style={
+          {
+            "backgroundColor": "#FFFFFF",
+            "height": 10,
+            "width": 16,
+          }
+        }
+        testID="register-eye"
+      />
+    </View>
+  </View>
+</View>
+`;

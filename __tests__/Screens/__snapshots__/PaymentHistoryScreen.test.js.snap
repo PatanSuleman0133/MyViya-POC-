@@ -1,0 +1,1049 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PaymentHistoryScreen for snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "flex": 1,
+    }
+  }
+  testID="payment-history-screen"
+>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 83,
+        "justifyContent": "space-between",
+        "marginTop": 15,
+        "width": 374,
+      }
+    }
+    testID="paymentscreen-testcard"
+  >
+    <Text
+      style={
+        {
+          "color": "#0098BA",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Select your statement
+    </Text>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderColor": "#0098BA",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "flexDirection": "row",
+          "height": 50,
+          "justifyContent": "space-between",
+          "padding": 13,
+          "width": 374,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+          }
+        }
+      >
+        ST12345
+      </Text>
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={false}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "opacity": 1,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Triangle.png",
+            }
+          }
+          style={
+            {
+              "height": 10,
+              "width": 16,
+            }
+          }
+          testID="paymentscreentextcard-image"
+        />
+      </View>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "flexDirection": "row",
+        "height": 41,
+        "justifyContent": "space-between",
+        "marginTop": 13,
+        "width": 374,
+      }
+    }
+    testID="paymentscreen-buttoncard"
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderColor": "#0098BA",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "flexDirection": "row",
+          "height": 41,
+          "justifyContent": "space-between",
+          "padding": 10,
+          "width": 285,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "700",
+            "lineHeight": 14.63,
+          }
+        }
+      >
+        123456789
+      </Text>
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Triangle.png",
+          }
+        }
+        style={
+          {
+            "height": 10,
+            "width": 16,
+          }
+        }
+        testID="paymentscreem-buttonimage"
+      />
+    </View>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "#0098BA",
+          "borderRadius": 6,
+          "height": 41,
+          "justifyContent": "center",
+          "opacity": 1,
+          "width": 60,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#FFFFFF",
+            "fontFamily": "montserrat",
+            "fontSize": 16,
+            "fontWeight": "700",
+            "lineHeight": 19.5,
+          }
+        }
+      >
+        GO
+      </Text>
+    </View>
+  </View>
+  <Text
+    style={
+      {
+        "color": "#4E4540",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "marginLeft": 15,
+        "marginTop": 15,
+      }
+    }
+  >
+    Payments
+  </Text>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "alignSelf": "center",
+        "backgroundColor": "#FFFFFF",
+        "borderRadius": 6,
+        "elevation": 10,
+        "height": 406,
+        "marginTop": 15,
+        "shadowColor": "#000",
+        "shadowOffset": {
+          "height": 0,
+          "width": 0,
+        },
+        "shadowOpacity": 0.25,
+        "shadowRadius": 10,
+        "width": 373,
+      }
+    }
+    testID="paymentscreen-bigcard"
+  >
+    <RCTScrollView
+      contentContainerStyle={
+        {
+          "alignItems": "center",
+          "height": 379,
+          "justifyContent": "center",
+          "marginTop": 15,
+          "width": 349,
+        }
+      }
+    >
+      <View>
+        <View
+          style={
+            {
+              "height": 98,
+              "marginBottom": 15,
+              "width": 338,
+            }
+          }
+          testID="paymentscreen-minicard"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "height": 49,
+                "padding": 5,
+                "width": 338,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Date
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                2023-12-01
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginLeft": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Reference
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                REF12345
+              </Text>
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "height": 49,
+                "padding": 5,
+                "width": 338,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "marginRight": 51.3,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Amount
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                100.00
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Type
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Credit
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Status
+              </Text>
+              <Text
+                style={
+                  [
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 14,
+                      "fontWeight": "700",
+                      "lineHeight": 17,
+                    },
+                    {
+                      "color": "#B5C428",
+                    },
+                  ]
+                }
+              >
+                Success
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "borderColor": "#7F7770",
+              "borderWidth": 0.5,
+              "height": 1,
+              "marginBottom": 10,
+              "width": 349,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "height": 98,
+              "marginBottom": 15,
+              "width": 338,
+            }
+          }
+          testID="paymentscreen-minicard"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "height": 49,
+                "padding": 5,
+                "width": 338,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Date
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                2023-12-01
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginLeft": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Reference
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                REF12345
+              </Text>
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "height": 49,
+                "padding": 5,
+                "width": 338,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "marginRight": 51.3,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Amount
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                100.00
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Type
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Credit
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Status
+              </Text>
+              <Text
+                style={
+                  [
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 14,
+                      "fontWeight": "700",
+                      "lineHeight": 17,
+                    },
+                    {
+                      "color": "#B5C428",
+                    },
+                  ]
+                }
+              >
+                Success
+              </Text>
+            </View>
+          </View>
+        </View>
+        <View
+          style={
+            {
+              "borderColor": "#7F7770",
+              "borderWidth": 0.5,
+              "height": 1,
+              "marginBottom": 10,
+              "width": 349,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "height": 98,
+              "marginBottom": 15,
+              "width": 338,
+            }
+          }
+          testID="paymentscreen-minicard"
+        >
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "height": 49,
+                "padding": 5,
+                "width": 338,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Date
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                2023-12-01
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginLeft": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Reference
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                REF12345
+              </Text>
+            </View>
+          </View>
+          <View
+            style={
+              {
+                "alignItems": "center",
+                "flexDirection": "row",
+                "height": 49,
+                "padding": 5,
+                "width": 338,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "marginRight": 51.3,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Amount
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                100.00
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Type
+              </Text>
+              <Text
+                style={
+                  {
+                    "color": "#4E4540",
+                    "fontFamily": "montserrat",
+                    "fontSize": 14,
+                    "fontWeight": "700",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Credit
+              </Text>
+            </View>
+            <View
+              style={
+                {
+                  "backgroundColor": "#979797",
+                  "borderColor": "#979797",
+                  "borderWidth": 0.5,
+                  "height": 41,
+                  "marginLeft": 10,
+                  "marginRight": 10,
+                  "width": 0.5,
+                }
+              }
+            />
+            <View
+              style={
+                {
+                  "marginRight": 15,
+                }
+              }
+            >
+              <Text
+                style={
+                  {
+                    "color": "#7F7770",
+                    "fontFamily": "montserrat",
+                    "fontSize": 12,
+                    "fontWeight": "400",
+                    "lineHeight": 17,
+                  }
+                }
+              >
+                Status
+              </Text>
+              <Text
+                style={
+                  [
+                    {
+                      "color": "#4E4540",
+                      "fontFamily": "montserrat",
+                      "fontSize": 14,
+                      "fontWeight": "700",
+                      "lineHeight": 17,
+                    },
+                    {
+                      "color": "#B5C428",
+                    },
+                  ]
+                }
+              >
+                Success
+              </Text>
+            </View>
+          </View>
+        </View>
+      </View>
+    </RCTScrollView>
+  </View>
+</View>
+`;

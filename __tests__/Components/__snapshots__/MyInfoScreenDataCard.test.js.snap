@@ -1,0 +1,248 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MyInfoScreenDataCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "height": 299,
+      "width": 364,
+    }
+  }
+  testID="myinfo-datacard"
+>
+  <Text
+    style={
+      {
+        "color": "#000000",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17.07,
+        "marginTop": 8,
+      }
+    }
+  >
+    1234
+  </Text>
+  <Text
+    style={
+      [
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17.07,
+          "marginTop": 8,
+        },
+        {
+          "color": "#4E4540",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "lineHeight": 16,
+          "marginTop": 5,
+        },
+      ]
+    }
+  >
+    +91 
+    1234567
+  </Text>
+  <View
+    style={
+      {
+        "borderColor": "#979797",
+        "borderWidth": 0.5,
+        "marginBottom": 10,
+        "marginTop": 10,
+        "width": 358,
+      }
+    }
+  />
+  <View
+    style={
+      [
+        {
+          "marginBottom": 10,
+          "marginTop": 10,
+        },
+        {
+          "flexDirection": "row",
+        },
+      ]
+    }
+  >
+    <View>
+      <Text
+        style={
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+          }
+        }
+      >
+        First name
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+            "marginTop": 5,
+          }
+        }
+      >
+        suleman
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "marginLeft": 30,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+          }
+        }
+      >
+        Last name
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "700",
+            "lineHeight": 17,
+            "marginTop": 5,
+          }
+        }
+      >
+        khan
+      </Text>
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "borderColor": "#979797",
+        "borderWidth": 0.5,
+        "marginBottom": 10,
+        "marginTop": 10,
+        "width": 358,
+      }
+    }
+  />
+  <View
+    style={
+      {
+        "marginBottom": 10,
+        "marginTop": 10,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Customer Number
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+          "marginTop": 5,
+        }
+      }
+      testID="customer-number"
+    >
+      123456
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "borderColor": "#979797",
+        "borderWidth": 0.5,
+        "marginBottom": 10,
+        "marginTop": 10,
+        "width": 358,
+      }
+    }
+  />
+  <View
+    style={
+      {
+        "marginBottom": 10,
+        "marginTop": 10,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Sequence Number
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+          "marginTop": 5,
+        }
+      }
+      testID="sequence-number"
+    >
+      123456
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "borderColor": "#979797",
+        "borderWidth": 0.5,
+        "marginBottom": 10,
+        "marginTop": 10,
+        "width": 358,
+      }
+    }
+  />
+</View>
+`;

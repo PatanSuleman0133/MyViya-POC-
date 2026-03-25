@@ -1,0 +1,96 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PromotionDropDown component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "flex-start",
+      "alignSelf": "center",
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 6,
+      "elevation": 10,
+      "height": 115,
+      "justifyContent": "center",
+      "padding": 15,
+      "position": "absolute",
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "height": 0,
+        "width": 0,
+      },
+      "shadowOpacity": 0.25,
+      "shadowRadius": 10,
+      "top": 100,
+      "width": 374,
+    }
+  }
+  testID="promotion-dropdown"
+>
+  <Text
+    style={
+      {
+        "color": "#000000",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "600",
+        "lineHeight": 17,
+        "marginBottom": 6,
+      }
+    }
+  >
+    demo
+  </Text>
+  <View
+    style={
+      {
+        "borderColor": "#F4F4F4",
+        "borderWidth": 1,
+        "height": 1,
+        "marginBottom": 5,
+        "marginTop": 6,
+        "width": 334,
+      }
+    }
+  />
+  <Text
+    style={
+      {
+        "color": "#000000",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "600",
+        "lineHeight": 17,
+        "marginBottom": 6,
+      }
+    }
+  >
+    sample
+  </Text>
+  <View
+    style={
+      {
+        "borderColor": "#F4F4F4",
+        "borderWidth": 1,
+        "height": 1,
+        "marginBottom": 5,
+        "marginTop": 6,
+        "width": 334,
+      }
+    }
+  />
+  <Text
+    style={
+      {
+        "color": "#000000",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "600",
+        "lineHeight": 17,
+        "marginBottom": 6,
+      }
+    }
+  >
+    free
+  </Text>
+</View>
+`;

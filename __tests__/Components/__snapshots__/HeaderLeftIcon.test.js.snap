@@ -1,0 +1,79 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`HeaderLeftIcon component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "flexDirection": "row",
+      "justifyContent": "flex-start",
+      "paddingLeft": 15,
+    }
+  }
+>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "opacity": 1,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "uri": "https://example.com/image1.png",
+        }
+      }
+      style={
+        {
+          "height": 18,
+          "width": 18,
+        }
+      }
+      testID="image1"
+    />
+  </View>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image2.png",
+      }
+    }
+    style={
+      {
+        "height": 22,
+        "marginLeft": 9,
+        "width": 56,
+      }
+    }
+    testID="image2"
+  />
+</View>
+`;

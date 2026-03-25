@@ -1,0 +1,92 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PayBillScreenCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignSelf": "center",
+      "backgroundColor": "#F4F4F4",
+      "borderRadius": 6,
+      "flexDirection": "row",
+      "height": 80,
+      "justifyContent": "space-between",
+      "marginTop": 15,
+      "width": 374,
+    }
+  }
+  testID="paybill-screencard"
+>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 40,
+        "marginLeft": 15,
+        "width": 120,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 20,
+        }
+      }
+    >
+      demo
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 20,
+        }
+      }
+    >
+      1234
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "flex-end",
+        "alignSelf": "center",
+        "marginRight": 15,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontFamily": "monserrat",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      34
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 14.63,
+        }
+      }
+    >
+      Bill amount
+    </Text>
+  </View>
+</View>
+`;

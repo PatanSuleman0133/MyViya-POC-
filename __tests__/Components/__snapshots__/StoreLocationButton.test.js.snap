@@ -1,0 +1,80 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StoreLocationButton component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={false}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "alignItems": "center",
+      "alignSelf": "center",
+      "backgroundColor": "#F36F21",
+      "borderRadius": 6,
+      "height": 50,
+      "justifyContent": "center",
+      "opacity": 1,
+      "width": 341,
+    }
+  }
+  testID="storelocation-button"
+>
+  <Text
+    style={
+      [
+        {
+          "color": "#FFFFFF",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "300",
+          "lineHeight": 14.63,
+        },
+        {
+          "fontSize": 16,
+          "fontWeight": "600",
+          "lineHeight": 19.5,
+        },
+      ]
+    }
+  >
+    demo
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#FFFFFF",
+        "fontFamily": "montserrat",
+        "fontSize": 12,
+        "fontWeight": "300",
+        "lineHeight": 14.63,
+      }
+    }
+  >
+    sample
+  </Text>
+</View>
+`;

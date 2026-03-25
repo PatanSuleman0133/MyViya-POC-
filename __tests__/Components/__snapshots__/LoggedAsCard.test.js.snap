@@ -1,0 +1,44 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LoggedAsCard  component for snapshot 1`] = `
+<View
+  style={
+    {
+      "padding": 10,
+    }
+  }
+  testID="logged-card"
+>
+  <Text
+    style={
+      {
+        "color": "#7F7770",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "400",
+        "lineHeight": 17,
+        "marginLeft": 15,
+        "marginTop": 15,
+      }
+    }
+  >
+    Logged in as
+  </Text>
+  <Text
+    style={
+      {
+        "color": "#4E4540",
+        "fontFamily": "montserrat",
+        "fontSize": 14,
+        "fontWeight": "700",
+        "lineHeight": 17,
+        "marginLeft": 15,
+        "marginTop": 15,
+      }
+    }
+  >
+    Customer number:
+    123
+  </Text>
+</View>
+`;

@@ -1,0 +1,37 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MenuScreenBannerCard component for snapshot 1`] = `
+<View
+  testID="menuscreen-Banner"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "height": 124,
+        "width": 363,
+      }
+    }
+    testID="menuscreen-image1"
+  />
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "center",
+        "height": 4,
+        "width": 45,
+      }
+    }
+    testID="menuscreen-image2"
+  />
+</View>
+`;

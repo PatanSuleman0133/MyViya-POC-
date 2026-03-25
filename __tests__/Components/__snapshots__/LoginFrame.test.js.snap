@@ -1,0 +1,112 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`LoginFrame component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "backgroundColor": "#FFFFFF",
+      "height": 160,
+      "opacity": 1,
+      "width": 176,
+    }
+  }
+  testID="frame-button"
+>
+  <Image
+    source={
+      {
+        "testUri": "../../../src/Assets/Images/LoginMask.png",
+      }
+    }
+    style={
+      {
+        "borderRadius": 6,
+        "height": 160,
+        "width": 176,
+      }
+    }
+    testID="image"
+  />
+  <View
+    style={
+      {
+        "backgroundColor": "#F36F21",
+        "borderBottomRightRadius": 6,
+        "borderBottomStartRadius": 6,
+        "height": 72,
+        "marginTop": "50%",
+        "position": "absolute",
+        "width": 176,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "alignSelf": "center",
+          "color": "#FFFFFF",
+          "fontFamily": "montserrat",
+          "fontSize": 20,
+          "fontWeight": "700",
+          "lineHeight": 24.38,
+          "marginBottom": 5,
+        }
+      }
+    >
+      Login
+    </Text>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "alignSelf": "center",
+          "height": 30,
+          "width": 157,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#FFFFFF",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 14.63,
+            "textAlign": "center",
+          }
+        }
+      >
+        Bill Pay, Promotions, Support & More 
+      </Text>
+    </View>
+  </View>
+</View>
+`;

@@ -1,0 +1,182 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`TransactionScreenBillDataMini component for snapshot 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "alignItems": "center",
+      "alignSelf": "center",
+      "flexDirection": "row",
+      "height": 38,
+      "justifyContent": "space-between",
+      "marginTop": 5,
+      "opacity": 1,
+      "padding": 5,
+      "width": 338,
+    }
+  }
+  testID="transaction-mini-card"
+>
+  <View
+    style={
+      {
+        "width": 100,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 17,
+          "marginBottom": 3,
+        }
+      }
+    >
+      Month
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 3,
+          },
+          {
+            "color": "#4E4540",
+            "fontWeight": "700",
+          },
+        ]
+      }
+    >
+      month
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "width": 100,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 17,
+          "marginBottom": 3,
+        }
+      }
+    >
+      Amount
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 3,
+          },
+          {
+            "color": "#4E4540",
+            "fontWeight": "700",
+          },
+        ]
+      }
+    >
+      23
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "width": 100,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#7F7770",
+          "fontFamily": "montserrat",
+          "fontSize": 12,
+          "fontWeight": "400",
+          "lineHeight": 17,
+          "marginBottom": 3,
+        }
+      }
+    >
+      Due Date
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "color": "#7F7770",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "400",
+            "lineHeight": 17,
+            "marginBottom": 3,
+          },
+          {
+            "color": "#4E4540",
+            "fontWeight": "700",
+          },
+        ]
+      }
+    >
+      duedate
+    </Text>
+  </View>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    testID="mini-data-image"
+  />
+</View>
+`;

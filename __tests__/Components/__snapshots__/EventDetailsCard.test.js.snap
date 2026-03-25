@@ -1,0 +1,250 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`EventDetailsCard component for snapshot 1`] = `
+<View
+  testID="event-details-card"
+>
+  <Image
+    source={
+      {
+        "uri": "https://example.com/image1.png",
+      }
+    }
+    style={
+      {
+        "alignSelf": "center",
+        "marginTop": 10,
+      }
+    }
+    testID="image"
+  />
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "height": 360,
+        "marginTop": 10,
+        "width": 348,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontFamily": "montserrat",
+          "fontSize": 17,
+          "fontWeight": "700",
+          "lineHeight": 23,
+        }
+      }
+    >
+      title
+    </Text>
+    <View
+      style={
+        {
+          "flexDirection": "row",
+          "height": 48,
+          "marginTop": 15,
+          "width": 234,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "uri": "https://example.com/image2.png",
+          }
+        }
+        style={
+          {
+            "borderRadius": 6,
+            "height": 48,
+            "width": 48,
+          }
+        }
+        testID="image1"
+      />
+      <View
+        style={
+          {
+            "height": 42,
+            "marginLeft": 15,
+            "width": 172,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#120D26",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "lineHeight": 19.5,
+            }
+          }
+        >
+          day
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#4E540",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "400",
+              "lineHeight": 20,
+            }
+          }
+        >
+          time
+        </Text>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "flexDirection": "row",
+          "height": 48,
+          "marginTop": 10,
+          "width": 168,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "uri": "https://example.com/image1.png",
+          }
+        }
+        style={
+          {
+            "borderRadius": 6,
+            "height": 48,
+            "width": 48,
+          }
+        }
+        testID="image2"
+      />
+      <View
+        style={
+          {
+            "height": 42,
+            "marginLeft": 15,
+            "width": 172,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#120D26",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "500",
+              "lineHeight": 19.5,
+            }
+          }
+        >
+          area
+        </Text>
+        <Text
+          style={
+            {
+              "color": "#4E540",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "400",
+              "lineHeight": 20,
+            }
+          }
+        >
+          place
+        </Text>
+      </View>
+    </View>
+    <Text
+      style={
+        {
+          "color": "#000000",
+          "fontFamily": "montserrat",
+          "fontSize": 15,
+          "fontWeight": "400",
+          "lineHeight": 20,
+          "marginTop": 15,
+        }
+      }
+    >
+      body
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignSelf": "center",
+        "marginTop": 20,
+      }
+    }
+  >
+    <View
+      testID="register-button"
+    >
+      <View
+        accessibilityState={
+          {
+            "busy": undefined,
+            "checked": undefined,
+            "disabled": undefined,
+            "expanded": undefined,
+            "selected": undefined,
+          }
+        }
+        accessibilityValue={
+          {
+            "max": undefined,
+            "min": undefined,
+            "now": undefined,
+            "text": undefined,
+          }
+        }
+        accessible={true}
+        collapsable={false}
+        focusable={false}
+        onClick={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "#F36F31",
+            "borderRadius": 6,
+            "height": 50,
+            "justifyContent": "center",
+            "marginBottom": 30,
+            "opacity": 1,
+            "width": 365,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#FFFFFF",
+              "fontSize": 16,
+              "fontWeight": "bold",
+            }
+          }
+        >
+          name
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
+`;

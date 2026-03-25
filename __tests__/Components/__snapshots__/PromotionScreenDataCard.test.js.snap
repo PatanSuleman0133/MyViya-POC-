@@ -1,0 +1,190 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`PromotionScreenDataCard component for rendering 1`] = `
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
+  }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onClick={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "borderRadius": 6,
+      "elevation": 10,
+      "height": 182,
+      "justifyContent": "center",
+      "marginTop": 10,
+      "opacity": 1,
+      "shadowColor": "#000",
+      "shadowOffset": {
+        "height": 0,
+        "width": 0,
+      },
+      "shadowOpacity": 0.25,
+      "shadowRadius": 10,
+      "width": 374,
+    }
+  }
+  testID="promotionscreen-datacard"
+>
+  <View
+    style={
+      {
+        "backgroundColor": "#F4F4F4",
+        "borderRadius": 6,
+        "height": 94,
+        "justifyContent": "center",
+        "padding": 15,
+        "width": 348,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#F36F21",
+          "fontFamily": "montserrat",
+          "fontSize": 17,
+          "fontWeight": "800",
+          "lineHeight": 17,
+          "marginBottom": 8,
+        }
+      }
+    >
+      Service 1
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#4E4540",
+          "fontSize": 14,
+          "fontWeight": "700",
+          "lineHeight": 17,
+        }
+      }
+    >
+      Description 1
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "height": 47,
+        "justifyContent": "space-between",
+        "marginTop": 10,
+        "width": 330,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "flex-start",
+          "height": 47,
+          "justifyContent": "center",
+          "width": 110,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#4E4540",
+            "fontFamily": "montserrat",
+            "fontSize": 12,
+            "fontWeight": "500",
+            "lineHeight": 25,
+          }
+        }
+      >
+        Plans Starting at 
+      </Text>
+      <Text
+        style={
+          [
+            {
+              "color": "#4E4540",
+              "fontFamily": "montserrat",
+              "fontSize": 12,
+              "fontWeight": "500",
+              "lineHeight": 25,
+            },
+            {
+              "fontSize": 21,
+              "fontWeight": "700",
+            },
+          ]
+        }
+      >
+        100
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 17,
+          "justifyContent": "space-between",
+          "width": 86,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Offer.png",
+          }
+        }
+        style={
+          {
+            "alignSelf": "center",
+            "height": 15,
+            "width": 15,
+          }
+        }
+        testID="promotiondatacard-image"
+      />
+      <Text
+        style={
+          {
+            "alignSelf": "center",
+            "color": "#FC3B3B",
+            "fontSize": 14,
+            "fontWeight": "900",
+            "lineHeight": 17,
+          }
+        }
+      >
+        20% Off
+      </Text>
+    </View>
+  </View>
+</View>
+`;

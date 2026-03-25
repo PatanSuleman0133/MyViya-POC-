@@ -1,0 +1,109 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`SideMenuHeader compoenent for snapshot 1`] = `
+<View
+  style={
+    {
+      "borderBottomColor": "#EA638B",
+      "borderBottomWidth": 0.5,
+      "flexDirection": "row",
+      "height": 128,
+      "paddingBottom": 24,
+      "paddingLeft": 16,
+      "paddingTop": 24,
+      "width": 326,
+    }
+  }
+  testID="sidemenu-header"
+>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "marginLeft": 20,
+        "marginTop": 10,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "height": 60,
+          "marginRight": 10,
+          "width": 60,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/ProfileBg.png",
+          }
+        }
+        style={
+          {
+            "height": 60,
+            "width": 60,
+          }
+        }
+        testID="menuheader-image1"
+      />
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Profile.png",
+          }
+        }
+        style={
+          {
+            "alignSelf": "center",
+            "height": 18.52,
+            "marginTop": 20,
+            "position": "absolute",
+            "width": 40,
+          }
+        }
+        testID="menuheader-image2"
+      />
+    </View>
+    <View
+      style={
+        {
+          "height": 50,
+          "marginLeft": 10,
+          "width": 100,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#000000",
+            "fontFamily": "montserrat",
+            "fontSize": 15,
+            "fontWeight": "700",
+            "lineHeight": 17.07,
+            "marginTop": 10,
+          }
+        }
+      >
+        Prepaid
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#000000",
+            "fontFamily": "montserrat",
+            "fontSize": 13,
+            "fontWeight": "300",
+            "lineHeight": 14.63,
+            "paddingTop": 5,
+          }
+        }
+      >
+        +592 - 6501012
+      </Text>
+    </View>
+  </View>
+</View>
+`;

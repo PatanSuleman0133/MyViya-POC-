@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "722233813410",
+    "project_id": "myviya",
+    "storage_bucket": "myviya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:722233813410:android:ec01617820c81232fe2afb",
+        "android_client_info": {
+          "package_name": "com.myviya"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2fs4hQ94vLRcQd5ZqzUXfdhZsmi4iJao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

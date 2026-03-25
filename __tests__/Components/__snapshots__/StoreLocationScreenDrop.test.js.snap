@@ -1,0 +1,632 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`StoreLocationScreenDrop component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "backgroundColor": "#FFFFFF",
+      "height": 452,
+      "position": "absolute",
+      "width": 414,
+    }
+  }
+  testID="storelocation-screendrop"
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "height": 80,
+        "marginBottom": 30,
+        "marginTop": 10,
+        "width": 377,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "borderColor": "#0098BA",
+          "borderRadius": 6,
+          "borderWidth": 1,
+          "height": 32,
+          "justifyContent": "center",
+          "width": 116,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#0C0C0C",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "325",
+            "lineHeight": 16.8,
+          }
+        }
+      >
+        Within 2 mile
+      </Text>
+    </View>
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "opacity": 1,
+        }
+      }
+    >
+      <Image
+        source={
+          {
+            "testUri": "../../../src/Assets/Images/Downarrow.png",
+          }
+        }
+        style={
+          {
+            "height": 27.77,
+            "marginLeft": 60,
+            "width": 33.27,
+          }
+        }
+        testID="storelocation-dropimage"
+      />
+    </View>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "height": 17,
+        "justifyContent": "space-between",
+        "marginTop": 10,
+        "width": 377,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "alignSelf": "center",
+          "color": "#0C0C0C",
+          "fontFamily": "montserrat",
+          "fontSize": 14,
+          "fontWeight": "600",
+          "lineHeight": 17.07,
+        }
+      }
+    >
+      Stores in George town
+    </Text>
+    <Text
+      style={
+        [
+          {
+            "alignSelf": "center",
+            "color": "#0C0C0C",
+            "fontFamily": "montserrat",
+            "fontSize": 14,
+            "fontWeight": "600",
+            "lineHeight": 17.07,
+          },
+          {
+            "color": "#767676",
+            "fontWeight": "352",
+            "lineHeight": 16.8,
+          },
+        ]
+      }
+    >
+      126 results
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "height": 242,
+        "marginTop": 27,
+        "width": 380,
+      }
+    }
+  >
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 60,
+          "opacity": 1,
+          "width": 330,
+        }
+      }
+      testID="storelocation-minicard"
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "height": 60,
+            "justifyContent": "center",
+            "width": 48,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Store.png",
+            }
+          }
+        />
+        <Text
+          style={
+            {
+              "color": "#F36F21",
+              "fontFamily": "montserrat",
+              "fontSize": 10,
+              "fontWeight": "600",
+              "lineHeight": 12.19,
+              "marginTop": 4,
+            }
+          }
+        >
+          Nearest
+        </Text>
+      </View>
+      <View
+        style={
+          {
+            "height": 57,
+            "justifyContent": "center",
+            "marginLeft": 17,
+            "width": 262,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#000000",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "lineHeight": 19.5,
+              "marginBottom": 3,
+            }
+          }
+        >
+          ST. CROIX
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "lineHeight": 19.5,
+                "marginBottom": 3,
+              },
+              {
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17.07,
+              },
+            ]
+          }
+        >
+          Telecommunications service provider
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "height": 13,
+              "justifyContent": "space-between",
+              "width": 108,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          >
+            1 mile
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          >
+            Open
+          </Text>
+        </View>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "borderColor": "#979797",
+          "borderWidth": 0.5,
+          "marginBottom": 10,
+          "marginTop": 10,
+          "width": 380,
+        }
+      }
+      testID="line"
+    />
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 60,
+          "opacity": 1,
+          "width": 330,
+        }
+      }
+      testID="storelocation-minicard"
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "height": 60,
+            "justifyContent": "center",
+            "width": 48,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Store.png",
+            }
+          }
+        />
+      </View>
+      <View
+        style={
+          {
+            "height": 57,
+            "justifyContent": "center",
+            "marginLeft": 17,
+            "width": 262,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#000000",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "lineHeight": 19.5,
+              "marginBottom": 3,
+            }
+          }
+        >
+          ST. CROIX
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "lineHeight": 19.5,
+                "marginBottom": 3,
+              },
+              {
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17.07,
+              },
+            ]
+          }
+        >
+          Telecommunications service provider
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "height": 13,
+              "justifyContent": "space-between",
+              "width": 108,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          >
+            1.2 mile
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          >
+            Open
+          </Text>
+        </View>
+      </View>
+    </View>
+    <View
+      style={
+        {
+          "borderColor": "#979797",
+          "borderWidth": 0.5,
+          "marginBottom": 10,
+          "marginTop": 10,
+          "width": 380,
+        }
+      }
+      testID="line"
+    />
+    <View
+      accessibilityState={
+        {
+          "busy": undefined,
+          "checked": undefined,
+          "disabled": undefined,
+          "expanded": undefined,
+          "selected": undefined,
+        }
+      }
+      accessibilityValue={
+        {
+          "max": undefined,
+          "min": undefined,
+          "now": undefined,
+          "text": undefined,
+        }
+      }
+      accessible={true}
+      collapsable={false}
+      focusable={false}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "height": 60,
+          "opacity": 1,
+          "width": 330,
+        }
+      }
+      testID="storelocation-minicard"
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "alignSelf": "center",
+            "height": 60,
+            "justifyContent": "center",
+            "width": 48,
+          }
+        }
+      >
+        <Image
+          source={
+            {
+              "testUri": "../../../src/Assets/Images/Store.png",
+            }
+          }
+        />
+      </View>
+      <View
+        style={
+          {
+            "height": 57,
+            "justifyContent": "center",
+            "marginLeft": 17,
+            "width": 262,
+          }
+        }
+      >
+        <Text
+          style={
+            {
+              "color": "#000000",
+              "fontFamily": "montserrat",
+              "fontSize": 16,
+              "fontWeight": "600",
+              "lineHeight": 19.5,
+              "marginBottom": 3,
+            }
+          }
+        >
+          ST. CROIX
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "#000000",
+                "fontFamily": "montserrat",
+                "fontSize": 16,
+                "fontWeight": "600",
+                "lineHeight": 19.5,
+                "marginBottom": 3,
+              },
+              {
+                "fontSize": 14,
+                "fontWeight": "400",
+                "lineHeight": 17.07,
+              },
+            ]
+          }
+        >
+          Telecommunications service provider
+        </Text>
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "flexDirection": "row",
+              "height": 13,
+              "justifyContent": "space-between",
+              "width": 108,
+            }
+          }
+        >
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          >
+            2 mile
+          </Text>
+          <Text
+            style={
+              {
+                "color": "#005EAD",
+                "fontFamily": "montserrat",
+                "fontSize": 11,
+                "fontWeight": "400",
+                "lineHeight": 13.41,
+              }
+            }
+          >
+            Open
+          </Text>
+        </View>
+      </View>
+    </View>
+  </View>
+</View>
+`;

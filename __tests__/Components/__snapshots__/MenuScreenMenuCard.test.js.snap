@@ -1,0 +1,80 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`MenuScreenMenuCard component for snapshot 1`] = `
+<View
+  style={
+    {
+      "alignItems": "center",
+      "alignSelf": "center",
+      "height": 95,
+      "width": 76,
+    }
+  }
+  testID="menuscree-Menucard"
+>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onClick={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    style={
+      {
+        "opacity": 1,
+      }
+    }
+  >
+    <Image
+      source={
+        {
+          "uri": "https://example.com/image1.png",
+        }
+      }
+      style={
+        {
+          "height": 60,
+          "width": 60,
+        }
+      }
+      testID="menucardimage"
+    />
+  </View>
+  <Text
+    style={
+      {
+        "color": "#4E4540",
+        "fontFamily": "montserrat",
+        "fontSize": 12,
+        "fontWeight": "700",
+        "lineHeight": 13.19,
+        "marginTop": 8,
+        "textAlign": "center",
+      }
+    }
+  >
+    sample
+  </Text>
+</View>
+`;
